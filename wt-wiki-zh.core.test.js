@@ -837,4 +837,35 @@ assert.equal(translateFixedText('Turret armor cheeks are near-impenetrable'), nu
 assert.equal(translateFixedText('Switch selected weapon to missiles'), null);
 assert.equal(translateFixedText('Did you know? // Thrust Vectoring Missiles'), null);
 
+// M. v1.4.0 游戏 2.63「幽灵 35」更新与五代机/潜艇/热成像/改装弹窗回归测试
+assert.equal(translateFixedText('Update 2.63 "Spectre 35"'), '更新 2.63「幽灵 35」');
+assert.equal(translateFixedText('F-35 "Lightning II"'), 'F-35“闪电 II”');
+assert.equal(translateUnitHref('/collections/family/f-35', 'F-35 "Lightning II"'), 'F-35“闪电 II”');
+assert.equal(translateFixedText('Stryker'), '“斯特赖克”装甲车');
+assert.equal(translateFixedText('Realistic Battles (tanks)'), '历史模式（陆战）');
+assert.equal(translateFixedText('Simulator Battles (tanks)'), '全真模式（陆战）');
+assert.equal(translateFixedText('LD-10 anti-radiation missiles'), 'LD-10 反辐射导弹');
+assert.equal(translateFixedText('GB6A cluster missile'), 'GB6A 集束导弹');
+assert.equal(translateFixedText('GB6A penetrating warhead missile'), 'GB6A 侵彻弹头导弹');
+assert.equal(translateFixedText('Kh-69 cluster'), 'Kh-69 集束');
+assert.equal(translateFixedText('Mark 10 magnetic mine'), 'Mark 10 磁性水雷');
+assert.equal(translateFixedText('500 kg KAB-500L-K guided cluster bomb'), '500 千克 KAB-500L-K 制导集束炸弹');
+assert.equal(translateFixedText('500 lb Mk 82 Snakeye high-drag tail fin retarded bomb'), '500 磅 Mk 82 Snakeye 尾翼减速高阻炸弹');
+assert.equal(translateFixedText('250 kg SAMP Type 25 200 parachute retarded bomb'), '250 千克 SAMP Type 25 200 伞式减速高阻炸弹');
+assert.equal(translateFixedText('Gunner:  TVD,  Generation 3'), '炮手：热成像，第 3 代');
+assert.equal(translateFixedText('Driver:  NVD,  Generation 2'), '驾驶员：夜视设备，第 2 代');
+assert.equal(
+  translateFixedText('SAPHEI-T: Semi armor-piercing high-explosive incendiary tracers shell'),
+  'SAPHEI-T：半穿甲高爆燃烧曳光弹'
+);
+assert.equal(translateFixedText('SARH+IOG+GNSS+DL'), '半主动雷达寻的 + 惯导 + 卫星导航 + 数据链');
+assert.equal(translateFixedText('SARH+IOG+GNSS'), '半主动雷达寻的 + 惯导 + 卫星导航');
+assert.equal(translateFixedText('GPS AGM'), 'GPS 制导空对地导弹');
+assert.equal(translateFixedText('IR AGM'), '红外制导空对地导弹');
+assert.equal(translateFixedText('Allows the installation of AGM-154C1 JSOW guided bombs.'), '可挂载 AGM-154C1 JSOW 制导炸弹。');
+assert.equal(translateFixedText('Allows the installation of R-74M2 air-to-air missiles.'), '可挂载 R-74M2 空对空导弹。');
+assert.equal(translateFixedText('Allows the installation of guided GPS bombs:'), '可携带 GPS 制导炸弹：');
+assert.equal(translateFixedText('Allows the installation of a T220 laser/electro-optical targeting pod.'), '可挂载 T220 激光/光电瞄准吊舱。');
+assert.equal(translateFixedText('Allows the installation of additional SUU-23/A gun pods.'), '可挂载额外的 SUU-23/A 机炮吊舱。');
+
 console.log('core tests passed');

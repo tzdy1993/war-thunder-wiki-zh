@@ -166,6 +166,8 @@
     "SARH": "半主动雷达寻的",
     "SARH+IOG": "半主动雷达寻的 + 惯导",
     "SARH+IOG+DL": "半主动雷达寻的 + 惯导 + 数据链",
+    "SARH+IOG+GNSS": "半主动雷达寻的 + 惯导 + 卫星导航",
+    "SARH+IOG+GNSS+DL": "半主动雷达寻的 + 惯导 + 卫星导航 + 数据链",
     "ARH": "主动雷达寻的",
     "ARH+IOG": "主动雷达寻的 + 惯导",
     "ARH+IOG+DL": "主动雷达寻的 + 惯导 + 数据链",
@@ -685,8 +687,11 @@
     "Air Defence fighter": "防空战斗机",
     "Strike UCAV": "攻击无人机",
     "Arcade Battles": "街机模式",
+    "Arcade Battles (tanks)": "街机模式（陆战）",
     "Realistic Battles": "历史模式",
+    "Realistic Battles (tanks)": "历史模式（陆战）",
     "Simulator Battles": "全真模式",
+    "Simulator Battles (tanks)": "全真模式（陆战）",
     "Regular vehicle": "常规载具",
     "Squadron vehicle": "联队载具",
     "Found:": "找到：",
@@ -2287,6 +2292,9 @@
     "Dynamic BR": "动态战斗权重",
     "Infantry Fighting Vehicle": "步兵战车",
     "Allows the installation of guided bombs:": "可携带制导炸弹：",
+    "Allows the installation of guided GPS bombs:": "可携带 GPS 制导炸弹：",
+    "Allows the installation of GPS guided missiles:": "可携带 GPS 制导导弹：",
+    "Allows the installation of IR guided missiles:": "可携带红外制导导弹：",
     "Air": "空中",
     "Engine Thrust": "发动机推力",
     "With full filling of main tanks.": "主油箱满油状态下。",
@@ -2768,6 +2776,7 @@ const FAMILY_COLLECTIONS = Object.freeze({
     "F-14 \"Tomcat\"": "F-14“雄猫”",
     "F-15 \"Eagle\"": "F-15“鹰”",
     "F-16 \"Fighting Falcon\"": "F-16“战隼”",
+    "F-35 \"Lightning II\"": "F-35“闪电 II”",
     "F-4 \"Phantom II\"": "F-4“鬼怪 II”",
     "F-5 \"Tiger II\"": "F-5“虎 II”",
     "F-8 \"Crusader II\"": "F-8“十字军 II”",
@@ -3038,6 +3047,7 @@ const FAMILY_COLLECTIONS = Object.freeze({
     "Strv 81/101": "Strv 81/101",
     "Strv m/41": "Strv m/41",
     "Strv m/42": "Strv m/42",
+    "Stryker": "“斯特赖克”装甲车",
     "Stryker IFV": "“斯特赖克”装甲车",
     "StuG III": "三号突击炮",
     "Studebaker US6": "斯蒂庞克 US6 卡车",
@@ -3227,6 +3237,7 @@ const FAMILY_COLLECTIONS = Object.freeze({
     "f-14": "F-14“雄猫”",
     "f-15": "F-15“鹰”",
     "f-16": "F-16“战隼”",
+    "f-35": "F-35“闪电 II”",
     "f-4": "F-4“鬼怪 II”",
     "f-5": "F-5“虎 II”",
     "f-8": "F-8“十字军 II”",
@@ -3666,6 +3677,7 @@ const FAMILY_COLLECTIONS = Object.freeze({
     "Sons of Attila": "阿提拉之子",
     "Space Race": "太空竞赛",
     "Spearhead": "进攻矛头",
+    "Spectre 35": "幽灵 35",
     "Starfighters": "星战士",
     "Steel Generals": "钢铁将军",
     "Storm Warning": "风暴来袭",
@@ -3829,6 +3841,10 @@ const FAMILY_COLLECTIONS = Object.freeze({
     'Practice tracer shell': '训练曳光弹',
     'High-explosive fragmentation bullet': '高爆破片弹',
     'Semi armor-piercing high-explosive incendiary shell': '半穿甲高爆燃烧弹',
+    'Semi armor-piercing high-explosive incendiary tracer shell': '半穿甲高爆燃烧曳光弹',
+    'Semi armor-piercing high-explosive incendiary tracers shell': '半穿甲高爆燃烧曳光弹',
+    'Semi-armor-piercing high-explosive incendiary tracer shell': '半穿甲高爆燃烧曳光弹',
+    'Semi-armor-piercing high-explosive incendiary tracers shell': '半穿甲高爆燃烧曳光弹',
     'High-explosive variable time fuze shell': '无线电引信高爆弹',
     'High-explosive with time fuze': '时间引信高爆弹',
     'High-explosive incendiary shell (minengeschoss)': '高爆燃烧弹（薄壳弹）',
@@ -4004,7 +4020,7 @@ const FAMILY_COLLECTIONS = Object.freeze({
     const unitNameReplacement = UNIT_NAME_TRANSLATIONS[normalized];
     if (unitNameReplacement) return preserveWhitespace(text, unitNameReplacement);
     const termReplacement = TERM_TRANSLATIONS[normalized];
-    if (termReplacement) return preserveWhitespace(text, termReplacement);
+    if (termReplacement && termReplacement !== normalized) return preserveWhitespace(text, termReplacement);
     const unlocksReplacement = UNLOCKS_TRANSLATIONS[normalized];
     if (unlocksReplacement) return preserveWhitespace(text, unlocksReplacement);
     const familyReplacement = FAMILY_COLLECTIONS[normalized];
@@ -4019,19 +4035,34 @@ const FAMILY_COLLECTIONS = Object.freeze({
       // 复合武器挂载规则：炸弹、导弹、火箭弹、鱼雷、水雷
       [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+armor-piercing\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 穿甲炸弹`],
       [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+incendiary\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 燃烧炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+guided\s+cluster\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 制导集束炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+cluster\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 集束炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+parachute\s+retarded\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 伞式减速高阻炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+high-drag\s+tail\s+fin\s+retarded\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 尾翼减速高阻炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+ballute-type\s+retarded\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 球伞减速高阻炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+depth\s+charge\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 航空深水炸弹`],
+      [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+guided\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 制导炸弹`],
       [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+(.+?)\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} ${officialOrRule(m[3])} 炸弹`],
       [/^([\d,]+(?:\.\d+)?)\s*(lb|kg)\s+bombs?$/i, (m) => `${m[1]} ${m[2].toLowerCase() === 'lb' ? '磅' : '千克'} 炸弹`],
+      [/^(.+?)\s+guided\s+cluster\s+bombs?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 制导集束炸弹` : null],
+      [/^(.+?)\s+cluster\s+bombs?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 集束炸弹` : null],
+      [/^(.+?)\s+Combined\s+Effects\s+Munitions?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 综合效应弹药` : null],
       [/^(.+?)\s+guided\s+bombs?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 制导炸弹` : null],
       [/^(.+?)\s+incendiary\s+bombs?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 燃烧炸弹` : null],
       [/^(.+?)\s+air-to-air\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 空对空导弹` : null],
       [/^(.+?)\s+air-to-surface\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 空对地导弹` : null],
       [/^(.+?)\s+anti-ship\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 反舰导弹` : null],
+      [/^(.+?)\s+anti-radiation\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 反辐射导弹` : null],
+      [/^(.+?)\s+penetrating\s+warhead\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 侵彻弹头导弹` : null],
+      [/^(.+?)\s+cluster\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 集束导弹` : null],
+      [/^([A-Za-z0-9\-]+)\s+cluster$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 集束` : null],
       [/^(.+?)\s+anti-tank(?:\s+guided)?\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 反坦克导弹` : null],
       [/^(.+?)\s+surface-to-air\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 地对空导弹` : null],
       [/^(.+?)\s+ATGMs?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 反坦克导弹` : null],
       [/^(.+?)\s+missiles?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 导弹` : null],
       [/^(.+?)\s+rockets?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 火箭弹` : null],
       [/^(.+?)\s+torpedoes?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 鱼雷` : null],
+      [/^(.+?)\s+magnetic\s+mines?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 磁性水雷` : null],
       [/^(.+?)\s+(?:naval\s+)?mines?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 水雷` : null],
       [/^(.+?)\s+depth\s+charges?$/i, (m) => isWeaponModelPrefix(m[1]) ? `${officialOrRule(m[1])} 深水炸弹` : null],
       [/^(\d+(?:\.\d+)?)-inch\/(\d+)\s+(.+?)\s+cannons?$/i, (m) => `${m[1]} 英寸/${m[2]} ${nickname(m[3])} 舰炮`],
@@ -4143,6 +4174,34 @@ const FAMILY_COLLECTIONS = Object.freeze({
         }
         return null;
       }],
+      // 战位与光电设备（置于冒号弹种规则之前，避免 "Gunner: TVD, Generation 3" 被拆分或误判）
+      [/^(Gunner|Commander|Driver|Loader|Pilot|Copilot):\s*(TVD|NVD)(?:,\s*Generation\s+(\d+))?$/i, (m) => {
+        const roles = {
+          'gunner': '炮手', 'commander': '车长', 'driver': '驾驶员',
+          'loader': '装填手', 'pilot': '飞行员', 'copilot': '副驾驶'
+        };
+        const devices = { 'tvd': '热成像', 'nvd': '夜视设备' };
+        const roleZh = roles[m[1].toLowerCase()] || m[1];
+        const devZh = devices[m[2].toLowerCase()] || m[2];
+        return m[3] ? `${roleZh}：${devZh}，第 ${m[3]} 代` : `${roleZh}：${devZh}`;
+      }],
+      // 通用 + 组合制导方式兜底（置于复合列表和冒号规则前）
+      [/^(GPS|IR)\s+AGM$/, (m) => `${m[1] === 'GPS' ? 'GPS ' : '红外'}制导空对地导弹`],
+      [/^(?:ARH|SARH|PRH|IR|TV|Laser|IOG|GNSS|DL|MITL)(?:\+(?:ARH|SARH|PRH|IR|TV|Laser|IOG|GNSS|DL|MITL))+$/, (m) => {
+        const gMap = {
+          'ARH': '主动雷达寻的',
+          'SARH': '半主动雷达寻的',
+          'PRH': '被动雷达寻的',
+          'IR': '红外',
+          'TV': '电视',
+          'Laser': '激光',
+          'IOG': '惯导',
+          'GNSS': '卫星导航',
+          'DL': '数据链',
+          'MITL': '人在回路',
+        };
+        return m[0].split('+').map(t => gMap[t] || t).join(' + ');
+      }],
       // 弹种缩写与全称映射（冒号与破折号拆解：整串优先匹配 SHELL_TYPES，避免 'Omni-purpose bullet' 被拆成 'Omni-purpose 子弹'）
       [/^([A-Za-z0-9/_()\-]+)\s*[:：]\s*(.+)$/, (m) => {
         const abbr = m[1];
@@ -4180,16 +4239,36 @@ const FAMILY_COLLECTIONS = Object.freeze({
         const weaponType = isCannon ? '机炮' : (isMG ? '机枪' : '');
         return `${calZh}${weaponType ? ' ' + weaponType : ''}使用 ${m[3].trim()} 弹药`;
       }],
-      // 改装件挂载说明（覆盖 LS-6 / GB / GBU / laser / IR / TV / satellite 制导炸弹与导弹）
-      [/^Allows the installation of\s+(?:(?!(?:laser|IR|TV|satellite)\b)([A-Za-z0-9\-]+)\s+)?(?:(laser|IR|TV|satellite)\s+)?(guided\s+)?(bombs|missiles|rockets)([:.]?)$/i, (m) => {
-        const model = m[1] ? ` ${m[1]} ` : '';
-        const modeMap = { laser: '激光', ir: '红外', tv: '电视', satellite: '卫星' };
-        const modeZh = m[2] ? (modeMap[m[2].toLowerCase()] || m[2]) : '';
-        const guidedZh = m[3] ? '制导' : '';
-        const typeMap = { bombs: '炸弹', missiles: '导弹', rockets: '火箭弹' };
-        const typeZh = typeMap[m[4].toLowerCase()] || m[4];
-        const punct = m[5] === ':' ? '：' : (m[5] === '.' ? '。' : '');
-        return `可挂载${model}${modeZh}${guidedZh}${typeZh}${punct}`;
+      // 改装件挂载说明（覆盖 LS-6 / GB / GBU / AGM-154C1 JSOW / AIM-120C / R-74M2 / laser / electro-optical / IR / TV / satellite / GPS 制导武器与吊舱）
+      [/^Allows the installation of\s+(?:(a|an)\s+)?(?:(additional)\s+)?(?:(?!(?:laser(?:\/electro-optical)?|IR|TV|satellite|GPS|guided|unguided|air-to-air|air-to-surface|air-to-ground|anti-ship|anti-radiation|anti-tank)\b)((?:[\d.,]+\s*(?:lb|kg)|[A-Za-z0-9\/\-]+(?:\s+(?!laser\b|IR\b|TV\b|satellite\b|GPS\b|guided\b|unguided\b|air-to-air\b|air-to-surface\b|air-to-ground\b|anti-ship\b|anti-radiation\b|anti-tank\b|bombs?\b|missiles?\b|rockets?\b|gun\s+pods?\b|targeting\s+pods?\b|mines?\b|torpedoes?\b)[A-Za-z0-9\/\-]+)?))\s+)?(?:(laser\/electro-optical|laser|IR|TV|satellite|GPS)\s+)?(?:(guided|unguided|air-to-air|air-to-surface|air-to-ground|anti-ship|anti-radiation|anti-tank)\s+)?(?:(guided)\s+)?(bombs?|missiles?|rockets?|gun\s+pods?|targeting\s+pods?|mines?|torpedoes?)([:.]?)$/i, (m) => {
+        const extraZh = m[2] ? '额外的' : '';
+        let modelRaw = m[3] ? m[3].trim() : '';
+        if (modelRaw) {
+          modelRaw = modelRaw.replace(/^([\d.,]+)\s*lb$/i, '$1 磅').replace(/^([\d.,]+)\s*kg$/i, '$1 千克');
+        }
+        const model = modelRaw ? ` ${modelRaw}${/(?:磅|千克)$/.test(modelRaw) ? '' : ' '}` : '';
+        const modeMap = {
+          'laser/electro-optical': '激光/光电',
+          'laser': '激光', 'ir': '红外', 'tv': '电视', 'satellite': '卫星', 'gps': 'GPS '
+        };
+        const roleMap = {
+          'guided': '制导', 'unguided': '无制导', 'air-to-air': '空对空',
+          'air-to-surface': '空对地', 'air-to-ground': '空对地',
+          'anti-ship': '反舰', 'anti-radiation': '反辐射', 'anti-tank': '反坦克'
+        };
+        const modeZh = m[4] ? (modeMap[m[4].toLowerCase()] || m[4]) : '';
+        const roleZh = m[5] ? (roleMap[m[5].toLowerCase()] || m[5]) : '';
+        const guidedZh = m[6] ? '制导' : '';
+        const t = m[7].toLowerCase().replace(/\s+/g, ' ');
+        const typeZh = t.startsWith('bomb') ? '炸弹'
+          : t.startsWith('missile') ? '导弹'
+          : t.startsWith('rocket') ? '火箭弹'
+          : t.startsWith('gun pod') ? '机炮吊舱'
+          : t.startsWith('targeting pod') ? '瞄准吊舱'
+          : t.startsWith('mine') ? '水雷'
+          : '鱼雷';
+        const punct = m[8] === ':' ? '：' : (m[8] === '.' ? '。' : '');
+        return `可挂载${extraZh}${model}${modeZh}${roleZh}${guidedZh}${typeZh}${punct}`;
       }],
       // 破折号弹药与自毁说明（支持 ATGM (tandem)、HEAT MP、AC shell 等带空格短缩写，且整串优先匹配 SHELL_TYPES）
       [/^([A-Za-z0-9_*()\-]+(?:\s+(?:\([A-Za-z0-9\-]+\)|[A-Za-z]{1,6}))?)\s+-\s+([A-Za-z].{3,})$/, (m) => {
@@ -4226,17 +4305,6 @@ const FAMILY_COLLECTIONS = Object.freeze({
           return `${prefix} ${shellZh}`;
         }
         return null;
-      }],
-      // 战位与光电设备
-      [/^(Gunner|Commander|Driver|Loader|Pilot|Copilot):\s*(TVD|NVD)$/i, (m) => {
-        const roles = {
-          'gunner': '炮手', 'commander': '车长', 'driver': '驾驶员',
-          'loader': '装填手', 'pilot': '飞行员', 'copilot': '副驾驶'
-        };
-        const devices = { 'tvd': '热成像', 'nvd': '夜视设备' };
-        const roleZh = roles[m[1].toLowerCase()] || m[1];
-        const devZh = devices[m[2].toLowerCase()] || m[2];
-        return `${roleZh}：${devZh}`;
       }],
       // 武器改件说明
       [/^Set of ([\d.,]+)\s*mm belts for (offensive|turret) weapons\.$/i, (m) => {

@@ -1,7 +1,7 @@
 # 战争雷霆维基汉化 (War Thunder Wiki Zh)
 
-[![Version](https://img.shields.io/badge/version-1.3.6-blue.svg)](https://github.com/tzdy1993/war-thunder-wiki-zh/releases)
-[![Game Version](https://img.shields.io/badge/War%20Thunder-2.61%20Eagle's%20Shadow-green.svg)](https://warthunder.com/)
+[![Version](https://img.shields.io/badge/version-1.4.0-blue.svg)](https://github.com/tzdy1993/war-thunder-wiki-zh/releases)
+[![Game Version](https://img.shields.io/badge/War%20Thunder-2.63%20Spectre%2035-green.svg)](https://warthunder.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 《战争雷霆》(War Thunder) 官方 Wiki（[wiki.warthunder.com](https://wiki.warthunder.com/)）全量界面、科技树与载具武器参数简体中文汉化用户脚本。
@@ -34,7 +34,7 @@
 
 ## 当前翻译范围
 
-- **载具家族/系列收藏全量覆盖**：全新支持 `collections/family` 页面 455 款载具家族合集卡片标题、系列数量统计与页面说明深度汉化，涵盖二战至现代各系主力陆海空载具家族。
+- **载具家族/系列收藏全量覆盖**：全新支持 `collections/family` 页面 456 款载具家族合集卡片标题、系列数量统计与页面说明深度汉化，涵盖二战至现代各系主力陆海空载具家族。
 - **首页五大板块入口卡片**：将竖排纯白中文直接高精度合成至 5 张无字原图内（与官方 `_en`/`_ru` 完全同构，零 CSS 偏移风险，支持深浅主题与一键还原官方原图）。
 - Wiki 顶部导航、按钮、分类、标签和固定提示。
 - 载具资料页的等级、战斗权重、国家、角色、规格、武器、经济、改装件和设置字段；其中固定词按客户端官方简中语言包校准。
@@ -44,7 +44,7 @@
 - 资料页的性能、襟翼、武器、经济、评分和标签字段；脚本会重新生成官方载具名称索引，补齐非链接的研发顺序和页面标题。
 - 飞行控制两行标签（`<div>Air<br>brake</div>`）按整词翻译：着陆襟翼 / 起飞襟翼 / 战斗襟翼 / 减速板 / 起落架收放。
 - 数值容器尾部单位翻译（`hp/t`→`马力/吨`、`km/h`→`千米/小时` 等，含模式切换拼接值如 `27.2…42.1 hp/t`）。
-- 版本名（`Update 1.45 "Steel Generals"`→`更新 1.45「钢铁将军」`，UPDATE_NAMES 86 条）。
+- 版本名（`Update 1.45 "Steel Generals"`→`更新 1.45「钢铁将军」`，UPDATE_NAMES 130 条）。
 - **原文/翻译切换**：位于左侧导航栏「作者支持计划」正下方（移动端/独立页面自动降级悬浮至左下角），一键在「显示原文」与「切换翻译」间无损切换，基于运行时记录完整还原文本节点、属性、浮层与链接状态。
 
 ## 明确不翻译（含涂装名）

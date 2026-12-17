@@ -887,6 +887,19 @@ unit,germ_pzkpfw_VI_ausf_h1_tiger_west_shop,Tiger West,西线虎
 unit,germ_pzkpfw_VI_ausf_h1_tiger_west_0,Pz.Kpfw. VI Tiger Ausf. H1 Westfront,六号坦克 H1 型 虎 (西线战场)
 unit,germ_pzkpfw_VI_ausf_h1_tiger_west_1,Tiger West,西线虎
 unit,germ_pzkpfw_VI_ausf_h1_tiger_west_2,Heavy tank,重型坦克
+unit,shop/group/germ_kit_4rank_group,Remnants,恶战之遗
+unit,germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_shop,Tiger II,虎王 (“恶战之遗”)
+unit,germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_0,Pz.Kpfw. Tiger Ausf. B,虎式坦克 B 型“虎王”(“恶战之遗”)
+unit,germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_1,Tiger II,虎王 (恶战)
+unit,germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_2,Heavy tank,重型坦克
+unit,germ_panzerjager_tiger_kit_4rank_shop,Jagdtiger,猎虎 (“恶战之遗”)
+unit,germ_panzerjager_tiger_kit_4rank_0,Jagdpanzer VI Jagdtiger,六号坦克歼击车 猎虎(“恶战之遗”)
+unit,germ_panzerjager_tiger_kit_4rank_1,Jagdtiger,猎虎 (恶战)
+unit,germ_panzerjager_tiger_kit_4rank_2,SPG,自行火炮
+unit,germ_flakpanzer_IV_Kugelblitz_kit_4rank_shop,Kugelblitz,球形闪电 (“恶战之遗”)
+unit,germ_flakpanzer_IV_Kugelblitz_kit_4rank_0,Flakpanzer IV Kugelblitz,四号防空坦克 球形闪电 (“恶战之遗”)
+unit,germ_flakpanzer_IV_Kugelblitz_kit_4rank_1,Kugelblitz,球形闪电 (恶战)
+unit,germ_flakpanzer_IV_Kugelblitz_kit_4rank_2,SPAA,自行防空炮
 unit,germ_pzkpfw_VI_ausf_h1_tiger_shop,Tiger H1,虎式坦克 H1 型
 unit,germ_pzkpfw_VI_ausf_h1_tiger_0,Pz.Kpfw. VI Tiger Ausf. H1,六号坦克 H1 型 虎式
 unit,germ_pzkpfw_VI_ausf_h1_tiger_1,Tiger H1,虎式坦克 H1 型
@@ -1099,6 +1112,10 @@ unit,jp_type_93_shop,Type 93,93 式近 SAM
 unit,jp_type_93_0,Type 93,近距离地对空导弹系统运载车 93 式
 unit,jp_type_93_1,Type 93,93 式近 SAM
 unit,jp_type_93_2,SAM,地空导弹系统
+unit,jp_mmpm_shop,MMPM,MMPM
+unit,jp_mmpm_0,Middle-range Multi-Purpose Missile,中距离多用途导弹 (MMPM) 运载车
+unit,jp_mmpm_1,MMPM,MMPM
+unit,jp_mmpm_2,SAM,反坦克导弹运载车
 unit,jp_type_87_shop,Type 87,87 式自行高射炮
 unit,jp_type_87_0,Twin 35 mm Self-Propelled Gun Type 87,双联 35 毫米自行高射炮 87 式
 unit,jp_type_87_1,Type 87,87 式自行高射炮
@@ -1199,6 +1216,10 @@ unit,us_hstv_l_shop,HSTV-L,HSTV-L
 unit,us_hstv_l_0,High Survivability Test Vehicle — Lightweight,轻型高生存能力测试车辆
 unit,us_hstv_l_1,HSTV-L,HSTV-L
 unit,us_hstv_l_2,Light tank,轻型坦克
+unit,us_himag_shop,HIMAG,HIMAG
+unit,us_himag_0,High Mobility/Agility Vehicle,高机动性/敏捷性试验车
+unit,us_himag_1,HIMAG,HIMAG
+unit,us_himag_2,Light tank,轻型坦克
 unit,us_m10_booker_late_shop,M10 Booker,M10 布克
 unit,us_m10_booker_late_0,M10 Booker,M10 布克
 unit,us_m10_booker_late_1,M10 Booker,M10 布克
@@ -1439,7 +1460,7 @@ unit,shop/group/il_tiran_4_group,Tiran 4/4S,蒂朗 4
 unit,shop/group/il_merkava_1_2_group,Merkava 1B/2B,梅卡瓦 Mk.1B/2B
 unit,shop/group/il_merkava_3_group,Merkava 3 B/C,梅卡瓦 Mk.3
 unit,shop/group/il_merkava_4_group,Merkava 4 B/LIC,梅卡瓦 Mk.4B/LIC
-unit,shop/group/germ_leopard_1_late_group,Leopard A1A1/1A5,豹 1A1A1/1A5
+unit,shop/group/germ_leopard_1_late_group,Leopard A1A1/1A5,豹 A1A1/1A5
 unit,shop/group/germ_prewar_pz_III_group,Pz.III B/E,三号坦克 B/E 型
 unit,shop/group/germ_Marder_III_group,Marder III/III H,黄鼠狼 III/III H 型
 unit,shop/group/us_m46_m47_group,M46/M47,M46/M47
@@ -2611,6 +2632,10 @@ unit,it_leopard_1a5_shop,▄Leopard 1A5,▄豹 1A5
 unit,it_leopard_1a5_0,▄Leopard 1A5,▄豹 1A5
 unit,it_leopard_1a5_1,▄Leopard 1A5,▄豹 1A5
 unit,it_leopard_1a5_2,MBT,主战坦克
+unit,germ_leopard_1a3_shop,Leopard A3A1,豹 A3A1
+unit,germ_leopard_1a3_0,Leopard A3A1,豹 A3A1
+unit,germ_leopard_1a3_1,Leopard A3A1,豹 A3A1
+unit,germ_leopard_1a3_2,MBT,主战坦克
 unit,germ_leopard_1a5_shop,Leopard 1A5,豹 1A5
 unit,germ_leopard_1a5_0,Leopard 1A5,豹 1A5
 unit,germ_leopard_1a5_1,Leopard 1A5,豹 1A5
@@ -3243,6 +3268,10 @@ unit,fr_vbci_shop,VBCI,VBCI
 unit,fr_vbci_0,VBCI (VCI),步兵装甲战斗载具 (步兵战车构型)
 unit,fr_vbci_1,VBCI,VBCI
 unit,fr_vbci_2,Light tank,轻型坦克
+unit,fr_vbci_philoctetes_shop,VBCI/T40,VBCI-2 (T40)
+unit,fr_vbci_philoctetes_0,VBCI/T40,步兵装甲战斗载具 2 型 (T40 炮塔模块)
+unit,fr_vbci_philoctetes_1,VBCI/T40,VBCI-2 (T40)
+unit,fr_vbci_philoctetes_2,Light tank,轻型坦克
 unit,fr_cv_9035_nl_shop,CV 9035NL,CV 9035NL
 unit,fr_cv_9035_nl_0,Infanteriegevechtsvoertuig CV 9035NL,9035 型步兵战车 (荷兰)
 unit,fr_cv_9035_nl_1,CV 9035NL,CV 9035NL
@@ -3705,8 +3734,8 @@ unit,wheeled_vehicles/us_m35a2_awning_ammo_carrier_2,Vehicle,车辆
 unit,wheeled_vehicles/us_m35a2_awning_0,M35A2,M35A2
 unit,wheeled_vehicles/us_m35a2_awning_1,M35A2,M35A2
 unit,wheeled_vehicles/us_m35a2_awning_2,Vehicle,车辆
-unit,wheeled_vehicles/us_m35a2_fuel_carrier_0,M35A2,M35A2
-unit,wheeled_vehicles/us_m35a2_fuel_carrier_1,M35A2,M35A2
+unit,wheeled_vehicles/us_m35a2_fuel_carrier_0,M49A2,M49A2
+unit,wheeled_vehicles/us_m35a2_fuel_carrier_1,M49A2,M49A2
 unit,wheeled_vehicles/us_m35a2_fuel_carrier_2,Vehicle,车辆
 unit,wheeled_vehicles/ussr_kamaz_4310_awning_0,KAMAZ-4310,KamAZ-4310
 unit,wheeled_vehicles/ussr_kamaz_4310_awning_1,KAMAZ-4310,KamAZ-4310
@@ -5295,6 +5324,10 @@ unit,su_22m4_de_wtd61_shop,◄Su-22M4 WTD61,◄苏-22M4 (WTD61)
 unit,su_22m4_de_wtd61_0,◄Su-22M4 WTD61,◄苏-22M4 国防军航空装备测试中心
 unit,su_22m4_de_wtd61_1,◄Su-22M4,◄苏-22M4
 unit,su_22m4_de_wtd61_2,◄Su-22,◄苏-22
+unit,su_22m4_iriaf_shop,▄Su-22M4,▄苏-22M4
+unit,su_22m4_iriaf_0,▄Su-22M4,▄苏-22M4
+unit,su_22m4_iriaf_1,▄Su-22M4,▄苏-22M4
+unit,su_22m4_iriaf_2,▄Su-22,▄苏-22
 unit,su_25_shop,Su-25,苏-25
 unit,su_25_0,Su-25,苏-25
 unit,su_25_1,Su-25,苏-25
@@ -6213,6 +6246,10 @@ unit,j_11b_shop,J-11B,歼-11B
 unit,j_11b_0,J-11B Responsive Dragon,歼-11B 应龙
 unit,j_11b_1,J-11B,歼-11B
 unit,j_11b_2,J-11,歼-11
+unit,j_15_shop,J-15,歼-15
+unit,j_15_0,J-15 Flying Shark,歼-15 飞鲨
+unit,j_15_1,J-15,歼-15
+unit,j_15_2,J-15,歼-15
 unit,j_15t_shop,J-15T,歼-15T
 unit,j_15t_0,J-15T Flying Shark,歼-15T 飞鲨
 unit,j_15t_1,J-15T,歼-15T
@@ -6221,6 +6258,10 @@ unit,j_16_shop,J-16,歼-16
 unit,j_16_0,J-16 Hidden Dragon,歼-16 潜龙
 unit,j_16_1,J-16,歼-16
 unit,j_16_2,J-16,歼-16
+unit,j_35_shop,J-35,歼-35
+unit,j_35_0,J-35 Blue Shark,歼-35 蓝鲨
+unit,j_35_1,J-35,歼-35
+unit,j_35_2,J-35,歼-35
 unit,shop/group/j_11_group,J-11,歼-11
 unit,q_5_early_shop,Q-5 early,强-5 早期型
 unit,q_5_early_0,Q-5 early,强-5 早期型
@@ -6524,6 +6565,10 @@ unit,h-75n_shop,Hawk H-75N,霍克 H-75N
 unit,h-75n_0,Hawk H-75N,霍克 H-75N
 unit,h-75n_1,H-75N,H-75N
 unit,h-75n_2,H-75,H-75
+unit,p_35a_shop,P-35A,P-35A
+unit,p_35a_0,P-35A,P-35A
+unit,p_35a_1,P-35A,P-35A
+unit,p_35a_2,P-35,P-35
 unit,p-36a_shop,P-36A,P-36A
 unit,p-36a_0,P-36A Hawk,P-36A 鹰
 unit,p-36a_1,P-36A,P-36A
@@ -7300,6 +7345,7 @@ unit,firefly_mk1_thailand_shop,▄Firefly F Mk I,▄萤火虫 F Mk I
 unit,firefly_mk1_thailand_0,▄Firefly F Mk I,▄萤火虫 F Mk I
 unit,firefly_mk1_thailand_1,▄Firefly F,▄萤火虫 F Mk I
 unit,firefly_mk1_thailand_2,▄Firefly,▄萤火虫
+unit,shop/group/firefly_p1y1_group,▄Firefly/P1Y1,▄Firefly/P1Y1
 unit,firefly_mk4_netherlands_shop,◘Firefly F.Mk.IV,◘萤火虫 F Mk IV
 unit,firefly_mk4_netherlands_0,◘Firefly F.Mk.IV,◘萤火虫 F Mk IV
 unit,firefly_mk4_netherlands_1,◘Firefly F.Mk.IV,◘萤火虫 F Mk IV
@@ -7530,6 +7576,10 @@ unit,spitfire_fr_mk14e_belgium_shop,▄Spitfire FR Mk XIVe,▄喷火 FR Mk XIVE
 unit,spitfire_fr_mk14e_belgium_0,▄Spitfire FR Mk XIVe,▄喷火 FR Mk XIVE
 unit,spitfire_fr_mk14e_belgium_1,▄Spitfire FR Mk XIV,▄喷火 FR Mk XIV
 unit,spitfire_fr_mk14e_belgium_2,▄Spitfire,▄喷火
+unit,r_38_belgium_shop,▄R-38,▄R-38
+unit,r_38_belgium_0,▄R-38,▄R-38
+unit,r_38_belgium_1,▄R-38,▄R-38
+unit,r_38_belgium_2,▄R-38,▄R-38
 unit,hunter_f9_rhodesia_shop,Hunter FGA.9,猎人 FGA.9
 unit,hunter_f9_rhodesia_0,Hunter FGA.9,猎人 FGA.9
 unit,hunter_f9_rhodesia_1,Hunter FGA.9,猎人 FGA.9
@@ -8887,6 +8937,10 @@ unit,mirage_2000d_rmv_shop,Mirage 2000D-RMV,幻影 2000D-RMV
 unit,mirage_2000d_rmv_0,Mirage 2000D-RMV,幻影 2000D-RMV
 unit,mirage_2000d_rmv_1,Mirage 2000,幻影 2000D
 unit,mirage_2000d_rmv_2,Mirage,幻影
+unit,mirage_2000_9ead_uae_shop,▄Mirage 2000-9EAD,幻影 2000-9EAD
+unit,mirage_2000_9ead_uae_0,▄Mirage 2000-9EAD,幻影 2000-9EAD
+unit,mirage_2000_9ead_uae_1,▄Mirage 2000,幻影 2000-9EAD
+unit,mirage_2000_9ead_uae_2,▄Mirage,幻影 2000
 unit,mirage_4000_shop,Mirage 4000,幻影 4000
 unit,mirage_4000_0,Mirage 4000,幻影 4000
 unit,mirage_4000_1,Mirage 4000,幻影 4000
@@ -9879,6 +9933,10 @@ unit,it_centauro_2_shop,Centauro II (P),半人马 II (P)
 unit,it_centauro_2_0,"Blindo pesante Centauro II, Prototipo",半人马重型装甲车 II 原型车
 unit,it_centauro_2_1,Centauro II (P),半人马 II (P)
 unit,it_centauro_2_2,Light tank,轻型坦克
+unit,it_c1_ariete_hitfact_mk2_shop,C1 Hitfact Mk.2,公羊(HITFACT Mk.II)
+unit,it_c1_ariete_hitfact_mk2_0,C1 Ariete Hitfact Mk.2,C1 公羊 (HITFACT Mk.II 炮塔)
+unit,it_c1_ariete_hitfact_mk2_1,C1 Hitfact Mk.2,公羊(HITFACT Mk.II)
+unit,it_c1_ariete_hitfact_mk2_2,Light tank,轻型坦克
 unit,it_fiat_cm52_shop,CM52,CM52 (M45)
 unit,it_fiat_cm52_0,Complesso da 12.7mm su CM 52,菲亚特 CM52 防空型 (M45 四联装防空机枪座)
 unit,it_fiat_cm52_1,CM52,CM52 (M45)
@@ -10235,6 +10293,10 @@ unit,ussr_t_80bvm_shop,T-80BVM,T-80BVM
 unit,ussr_t_80bvm_0,T-80BVM,T-80BVM
 unit,ussr_t_80bvm_1,T-80BVM,T-80BVM
 unit,ussr_t_80bvm_2,MBT,主战坦克
+unit,ussr_t_80bv_rm_shop,T-80BV-RM,T-80BV-RM
+unit,ussr_t_80bv_rm_0,T-80BV-RM,T-80BV-RM
+unit,ussr_t_80bv_rm_1,T-80BV-RM,T-80BV-RM
+unit,ussr_t_80bv_rm_2,MBT,主战坦克
 unit,tu_95m_shop,Tu-95M,图-95M
 unit,tu_95m_0,Tu-95M,图-95M
 unit,tu_95m_1,Tu-95M,图-95M
@@ -10883,6 +10945,10 @@ unit,us_m901_itv_shop,M901,M901
 unit,us_m901_itv_0,"Combat Vehicle, Anti-tank, Improved TOW Vehicle, M901",TOW 改进型运载反坦克战车 M901
 unit,us_m901_itv_1,M901,M901
 unit,us_m901_itv_2,SPG,自行火炮
+unit,us_m1134_shop,M1134,M1134
+unit,us_m1134_0,Antitank Guided Missile Vehicle M1134,反坦克导弹载具 M1134
+unit,us_m1134_1,M1134,M1134
+unit,us_m1134_2,SPG,自行火炮
 unit,it_c13_tua_shop,C13/TUA,C13/TUA
 unit,it_c13_tua_0,OTO C13/TUA,奥托-梅莱拉 C13/TUA
 unit,it_c13_tua_1,C13/TUA,C13/TUA
@@ -11061,10 +11127,18 @@ unit,mig_29kr_9_41r_shop,MiG-29KR (9-41R),米格-29KR
 unit,mig_29kr_9_41r_0,MiG-29KR (9-41R),米格-29KR (9-41R)
 unit,mig_29kr_9_41r_1,MiG-29KR,米格-29KR
 unit,mig_29kr_9_41r_2,MiG-29,米格-29K
+unit,mig_29k_india_shop,▄MiG-29K,▄米格-29K
+unit,mig_29k_india_0,▄MiG-29K,▄米格-29K
+unit,mig_29k_india_1,▄MiG-29K,▄米格-29K
+unit,mig_29k_india_2,▄MiG-29,▄米格-29K
 unit,mig_29smt_9_19_missile_test_shop,MiG-29SMT (9-19),米格-29SMT
 unit,mig_29smt_9_19_missile_test_0,MiG-29SMT (9-19),米格-29SMT (9-19)
 unit,mig_29smt_9_19_missile_test_1,MiG-29SMT,米格-29SMT
 unit,mig_29smt_9_19_missile_test_2,MiG-29,米格-29
+unit,mig_29m2_egypt_shop,▄MiG-29M2,米格-29M2
+unit,mig_29m2_egypt_0,▄MiG-29M2,米格-29M2
+unit,mig_29m2_egypt_1,▄MiG-29M2,米格-29M2
+unit,mig_29m2_egypt_2,▄MiG-29,米格-29M
 unit,mig_35_shop,MiG-35,米格-35
 unit,mig_35_0,MiG-35,米格-35
 unit,mig_35_1,MiG-35,米格-35
@@ -11121,6 +11195,10 @@ unit,su_33_shop,Su-33,苏-33
 unit,su_33_0,Su-33,苏-33
 unit,su_33_1,Su-33,苏-33
 unit,su_33_2,Su-33,苏-33
+unit,su_35s_shop,Su-35S,苏-35S
+unit,su_35s_0,Su-35S,苏-35S
+unit,su_35s_1,Su-35S,苏-35S
+unit,su_35s_2,Su-35,苏-35
 unit,f-4c_shop,F-4C Phantom II,F-4C
 unit,f-4c_0,F-4C Phantom II,F-4C 鬼怪 II
 unit,f-4c_1,F-4C,F-4C
@@ -11158,6 +11236,10 @@ unit,f-4f_kws_lv_shop,◄F-4F KWS LV,◄F-4F KWS LV
 unit,f-4f_kws_lv_0,◄F-4F KWS LV (ICE) Phantom II,◄F-4F 作战效能提升-防空型 (ICE) 鬼怪 II
 unit,f-4f_kws_lv_1,◄F-4F KWS,◄F-4F KWS
 unit,f-4f_kws_lv_2,◄F-4F,◄F-4F
+unit,f_4f_kws_lv_wtd61_shop,◄F-4F KWS LV WTD61,◄F-4F KWS LV (WTD61)
+unit,f_4f_kws_lv_wtd61_0,◄F-4F KWS LV (ICE) Phantom II WTD61,◄F-4F 作战效能提升-防空型 (ICE) 鬼怪 II 国防军航空装备测试中心
+unit,f_4f_kws_lv_wtd61_1,◄F-4F KWS WTD61,◄F-4F KWS (WTD61)
+unit,f_4f_kws_lv_wtd61_2,◄F-4F,◄F-4F
 unit,f-4ej_shop,F-4EJ Phantom II,F-4EJ
 unit,f-4ej_0,F-4EJ Phantom II,F-4EJ 鬼怪 II
 unit,f-4ej_1,F-4EJ,F-4EJ
@@ -11398,6 +11480,10 @@ unit,f_16aj_shop,F-16AJ,F-16AJ
 unit,f_16aj_0,F-16AJ Fighting Falcon,F-16AJ 战隼
 unit,f_16aj_1,F-16AJ,F-16AJ
 unit,f_16aj_2,F-16,F-16
+unit,f_16bm_indonesia_shop,◥F-16BM,◥F-16BM
+unit,f_16bm_indonesia_0,◥F-16BM Block 20 eMLU Fighting Falcon,◥F-16BM Block 20 eMLU Fighting Falcon
+unit,f_16bm_indonesia_1,◥F-16BM,◥F-16BM
+unit,f_16bm_indonesia_2,◥F-16,◥F-16
 unit,f_2a_shop,F-2A,F-2A
 unit,f_2a_0,F-2A Viper Zero,F-2A 蝰蛇零战
 unit,f_2a_1,F-2A,F-2A
@@ -11451,6 +11537,38 @@ unit,f_16xl_shop,F-16XL,F-16XL
 unit,f_16xl_0,F-16XL-1,F-16XL-1
 unit,f_16xl_1,F-16XL,F-16XL
 unit,f_16xl_2,F-16,F-16XL
+unit,f_35a_shop,F-35A,F-35A
+unit,f_35a_0,F-35A,F-35A 闪电 II
+unit,f_35a_1,F-35A,F-35A
+unit,f_35a_2,F-35,F-35
+unit,f_35a_raaf_shop,▄F-35A,▄F-35A
+unit,f_35a_raaf_0,▄F-35A,▄F-35A 闪电 II
+unit,f_35a_raaf_1,▄F-35A,▄F-35A
+unit,f_35a_raaf_2,▄F-35,▄F-35
+unit,f_35a_netherlands_shop,◘F-35A,◘F-35A
+unit,f_35a_netherlands_0,◘F-35A,◘F-35A 闪电 II
+unit,f_35a_netherlands_1,◘F-35A,◘F-35A
+unit,f_35a_netherlands_2,◘F-35,◘F-35
+unit,f_35a_japan_shop,▅F-35A,▅F-35A
+unit,f_35a_japan_0,▅F-35A,▅F-35A 闪电 II
+unit,f_35a_japan_1,▅F-35A,▅F-35A
+unit,f_35a_japan_2,▅F-35,▅F-35
+unit,f_35a_italy_shop,▄F-35A,▄F-35A
+unit,f_35a_italy_0,▄F-35A,▄F-35A 闪电 II
+unit,f_35a_italy_1,▄F-35A,▄F-35A
+unit,f_35a_italy_2,▄F-35,▄F-35
+unit,f_35a_germany_shop,◄F-35A,◄F-35A
+unit,f_35a_germany_0,◄F-35A,◄F-35A 闪电 II
+unit,f_35a_germany_1,◄F-35A,◄F-35A
+unit,f_35a_germany_2,◄F-35,◄F-35
+unit,f_35a_finland_shop,▄F-35A,▄F-35A
+unit,f_35a_finland_0,▄F-35A,▄F-35A 闪电 II
+unit,f_35a_finland_1,▄F-35A,▄F-35A
+unit,f_35a_finland_2,▄F-35,▄F-35
+unit,f_35i_adir_shop,F-35I,F-35I
+unit,f_35i_adir_0,F-35I Adir,F-35I 强大
+unit,f_35i_adir_1,F-35I,F-35I
+unit,f_35i_adir_2,F-35,F-35I
 unit,mi_24p_german_hfs80_shop,◄Mi-24P HFS 80,◄米-24P (陆航第 80 中队)
 unit,mi_24p_german_hfs80_0,◄Mi-24P HFS 80,◄米-24P (陆军航空兵第 80 中队)
 unit,mi_24p_german_hfs80_1,◄Mi-24P HFS 80,◄米-24P (陆航第 80 中队)
@@ -12284,6 +12402,10 @@ unit,cn_type_58_shop,T-34-85 Gai,T-34-85 改
 unit,cn_type_58_0,T-34-85 Gai,T-34-85 指挥塔改进型
 unit,cn_type_58_1,T-34-85,T-34-85 改
 unit,cn_type_58_2,Medium tank,中型坦克
+unit,cn_t_34_85_tpo_50_shop,T-34-85 (TPO-50),␗T-34-85/TPO-50
+unit,cn_t_34_85_tpo_50_0,T-34-85 (TPO-50),␗T-34-85/TPO-50
+unit,cn_t_34_85_tpo_50_1,T-34-85,␗T-34-85/TPO-50
+unit,cn_t_34_85_tpo_50_2,Medium tank,中型坦克
 unit,cn_pt_76_shop,␗PT-76,␗PT-76
 unit,cn_pt_76_0,␗PT-76,␗PT-76
 unit,cn_pt_76_1,␗PT-76,␗PT-76
@@ -12332,6 +12454,10 @@ unit,cn_zbd_04_shop,ZBD04,ZBD04
 unit,cn_zbd_04_0,ZhuangJia BuBing LÜDai 04,装甲-步战-履带 04 式 (WZ502)
 unit,cn_zbd_04_1,ZBD04,ZBD04
 unit,cn_zbd_04_2,Light tank,轻型坦克
+unit,cn_vn_20_shop,VN20,VN20
+unit,cn_vn_20_0,VN20,VN20
+unit,cn_vn_20_1,VN20,VN20
+unit,cn_vn_20_2,Light tank,轻型坦克
 unit,cn_ztz_59a_shop,ZTZ59A,ZTZ59A
 unit,cn_ztz_59a_0,ZhuangJia Tanke ZhuZhan 59A,装甲-坦克-主战 59A 式 (WZ120A)
 unit,cn_ztz_59a_1,ZTZ59A,ZTZ59A
@@ -15160,6 +15286,8 @@ unit,shop/group/germ_westfalen_helgoland_group,SMS Westfalen/Helgoland,威斯特
 unit,shop/group/us_cruiser_northampton_pensacola_group,USS Northampton/Portland/Pensacola,北安普敦/波特兰/彭萨科拉
 unit,shop/group/ussr_cruiser_chapaev_kutuzov_group,Project 68,68 型
 unit,shop/group/jp_cruiser_furutaka_aoba_group,IJN Furutaka/Aoba,古鹰/青叶
+unit,shop/group/us_cruiser_atlanta_juneau_group,USS Atlanta/USS Juneau,亚特兰大/朱诺
+unit,shop/group/fr_destroyer_kleber_duchaffault_group,Kleber/Jurien,克莱贝尔/杜-查福德
 unit,jp_armoredcruiser_kurama_shop,IJN Kurama,鞍马
 unit,jp_armoredcruiser_kurama_0,"Kurama-class, IJN Kurama, 1920",鞍马型巡洋战舰“鞍马”号 (1920)
 unit,jp_armoredcruiser_kurama_1,IJN Kurama,鞍马
@@ -15192,18 +15320,30 @@ unit,ussr_destroyer_pr45_shop,Opytny,实验
 unit,ussr_destroyer_pr45_0,"Pr.45, Opytny, 1942",45 型 (实验级) 驱逐舰“实验”号 (1942)
 unit,ussr_destroyer_pr45_1,Opytny,实验
 unit,ussr_destroyer_pr45_2,Destroyer,驱逐舰
-unit,germ_sub_type_7_shop,Type VII,VII 型
-unit,germ_sub_type_7_0,Type VII,VII 型潜艇
-unit,germ_sub_type_7_1,Type VII,VII 型
+unit,germ_sub_type_7_shop,U-27,U-27
+unit,germ_sub_type_7_0,"Type VIIA, U-27, 1936",VII 型潜艇 U-27 号
+unit,germ_sub_type_7_1,U-27,U-27
 unit,germ_sub_type_7_2,Submarine,潜艇
-unit,germ_sub_type_21_shop,Type XXI,Type XXI
-unit,germ_sub_type_21_0,Type XXI,Type XXI
-unit,germ_sub_type_21_1,Type XXI,Type XXI
-unit,germ_sub_type_21_2,Submarine,Submarine
-unit,us_sub_tang_shop,Type Tang,Type Tang
-unit,us_sub_tang_0,Type Tang,Type Tang
-unit,us_sub_tang_1,Type Tang,Type Tang
-unit,us_sub_tang_2,Submarine,Submarine
+unit,germ_sub_type_7b_shop,U-45,U-45
+unit,germ_sub_type_7b_0,"Type VIIB, U-45, 1939",VIIB 型潜艇 U-45 号
+unit,germ_sub_type_7b_1,U-45,U-45
+unit,germ_sub_type_7b_2,Submarine,潜艇
+unit,germ_sub_type_7c_41_shop,U-292,U-292
+unit,germ_sub_type_7c_41_0,"Type VIIC/41, U-292, 1943",VIIC/41 型潜艇 U-292 号
+unit,germ_sub_type_7c_41_1,U-292,U-292
+unit,germ_sub_type_7c_41_2,Submarine,潜艇
+unit,germ_sub_type_9c_40_shop,U-167,U-167
+unit,germ_sub_type_9c_40_0,"Type IXC/40, U-167, 1942","Type IXC/40, U-167, 1942"
+unit,germ_sub_type_9c_40_1,U-167,U-167
+unit,germ_sub_type_9c_40_2,Submarine,Submarine
+unit,germ_sub_type_21_shop,Type XXI,XXI 型
+unit,germ_sub_type_21_0,Type XXI,XXI 型
+unit,germ_sub_type_21_1,Type XXI,XXI 型
+unit,germ_sub_type_21_2,Submarine,潜艇
+unit,us_sub_tang_shop,Type Tang,刺尾鲷级
+unit,us_sub_tang_0,Type Tang,刺尾鲷级
+unit,us_sub_tang_1,Type Tang,刺尾鲷级
+unit,us_sub_tang_2,Submarine,潜艇
 unit,us_destroyer_fletcher_sub_event_shop,USS Fletcher,弗莱彻
 unit,us_destroyer_fletcher_sub_event_0,USS Fletcher,弗莱彻级驱逐舰“弗莱彻”号
 unit,us_destroyer_fletcher_sub_event_1,USS Fletcher,弗莱彻
@@ -16030,9 +16170,53 @@ unit,uk_cruiser_danae_class_0,"Danae-class, HMS Danae (D44), 1944","D 级轻巡�
 unit,uk_cruiser_danae_class_1,Danae,达娜厄
 unit,uk_cruiser_danae_class_2,Light cruiser,轻巡洋舰
 unit,us_pce_842_class_shop,PCE-842,PCE-842
-unit,us_pce_842_class_0,"PCE-842-class, PCE-842","PCE-842-class, PCE-842"
+unit,us_pce_842_class_0,"PCE-842-class, PCE-842",PCE-842 级巡逻护航舰 PCE-842 号
 unit,us_pce_842_class_1,PCE-842,PCE-842
-unit,us_pce_842_class_2,Gunboat,Gunboat
+unit,us_pce_842_class_2,Gunboat,炮艇
+unit,uk_battleship_king_georg_v_shop,HMS King George V,英王乔治五世
+unit,uk_battleship_king_georg_v_0,"King George V-class, HMS King George V (41), 1945","英王乔治五世级战列舰“英王乔治五世”号 (41, 1945)"
+unit,uk_battleship_king_georg_v_1,HMS King George V,英王乔治五世
+unit,uk_battleship_king_georg_v_2,Battleship,战列舰
+unit,us_cruiser_juneau_class_shop,USS Juneau,朱诺
+unit,us_cruiser_juneau_class_0,"Juneau-class, USS Juneau (CLAA-119), 1952","朱诺级防空巡洋舰“朱诺”号 (CLAA-119, 1952)"
+unit,us_cruiser_juneau_class_1,USS Juneau,朱诺
+unit,us_cruiser_juneau_class_2,Light cruiser,轻巡洋舰
+unit,us_mark6_shop,Mark VI,Mark VI
+unit,us_mark6_0,Mark VI patrol boat,Mark VI 巡逻艇
+unit,us_mark6_1,Mark VI,Mark VI
+unit,us_mark6_2,Motor gun boat,机动炮艇
+unit,ussr_tk_1003_shop,TK-1003,TK-1003
+unit,ussr_tk_1003_0,"S-14-class, TK-1003",S 14 型快艇 TK-1003 号
+unit,ussr_tk_1003_1,TK-1003,TK-1003
+unit,ussr_tk_1003_2,Motor torpedo boat,鱼雷艇
+unit,germ_type148_marder_shop,Marder,黄鼠狼
+unit,germ_type148_marder_0,"Tiger-class, Marder (S44)",148 型 (虎级) 导弹攻击快艇“黄鼠狼”号 (S44)
+unit,germ_type148_marder_1,Marder,黄鼠狼
+unit,germ_type148_marder_2,Fast Attack Craft,攻击快艇
+unit,jp_destroyer_akizuki1959_shop,JDS Akizuki,秋月 (DD161)
+unit,jp_destroyer_akizuki1959_0,"Akizuki class, JDS Akizuki, 1960","秋月型驱逐舰“秋月”号 (DD161, 1960)"
+unit,jp_destroyer_akizuki1959_1,JDS Akizuki,秋月 (DD161)
+unit,jp_destroyer_akizuki1959_2,Destroyer,驱逐舰
+unit,fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop,Jurien de la Gravière,杜-查福德
+unit,fr_destroyer_jurien_de_la_graviere_class_duchaffault_0,"Jurien de la Gravière-class, Jurien de la Gravière, 1948",朱里安·德·拉·格拉维埃级驱逐舰“杜-查福德”号 (1948)
+unit,fr_destroyer_jurien_de_la_graviere_class_duchaffault_1,Jurien de la Gravière,杜-查福德
+unit,fr_destroyer_jurien_de_la_graviere_class_duchaffault_2,Destroyer,驱逐舰
+unit,us_sub_cachalot_shop,USS Cachalot,抹香鲸
+unit,us_sub_cachalot_0,"Cachalot-class, USS Cachalot (SS-170), 1939","抹香鲸级潜艇“抹香鲸”号 (SS-170, 1939)"
+unit,us_sub_cachalot_1,USS Cachalot,抹香鲸
+unit,us_sub_cachalot_2,Submarine,潜艇
+unit,us_sub_porpoise_shop,USS Porpoise,鼠海豚
+unit,us_sub_porpoise_0,"Porpoise-class, USS Porpoise (SS-172), 1942","鼠海豚级潜艇“鼠海豚”号 (SS-172, 1942)"
+unit,us_sub_porpoise_1,USS Porpoise,鼠海豚
+unit,us_sub_porpoise_2,Submarine,潜艇
+unit,us_sub_plunger_shop,USS Plunger,USS Plunger
+unit,us_sub_plunger_0,"Porpoise-class, USS Plunger (SS-179), 1943","Porpoise-class, USS Plunger (SS-179), 1943"
+unit,us_sub_plunger_1,USS Plunger,USS Plunger
+unit,us_sub_plunger_2,Submarine,Submarine
+unit,us_sub_dolphin_shop,USS Dolphin,USS Dolphin
+unit,us_sub_dolphin_0,"Dolphin-class, USS Dolphin (SS-169), 1940","Dolphin-class, USS Dolphin (SS-169), 1940"
+unit,us_sub_dolphin_1,USS Dolphin,USS Dolphin
+unit,us_sub_dolphin_2,Submarine,Submarine
 unit,cn_cm_34_shop,CM34,CM34
 unit,cn_cm_34_0,CM34,CM34“云豹”轮式步兵战车
 unit,cn_cm_34_1,CM34,CM34
@@ -16098,12 +16282,24 @@ unit,ussr_ai_tbm_9k79_tochka_2,TBM,战术弹道导弹
 unit,ussr_ai_tbm_9k720_m_iskander_0,"9K720 ""Iskander-M"" tactical ballistic missile",9K720 伊斯坎德尔-M 战术弹道导弹
 unit,ussr_ai_tbm_9k720_m_iskander_1,"""Iskander-M"" TBM",伊斯坎德尔-M 战术弹道导弹
 unit,ussr_ai_tbm_9k720_m_iskander_2,TBM,战术弹道导弹
+unit,ussr_ai_coastal_asm_3k60_bal_0,"3K60 ""Bal"" coastal defense missile system",3K60 舞会 岸防导弹系统
+unit,ussr_ai_coastal_asm_3k60_bal_1,"""Bal"" CDMS",3K60 舞会
+unit,ussr_ai_coastal_asm_3k60_bal_2,CDMS,岸防导弹系统
+unit,ussr_ai_coastal_asm_4k51_rubezh_0,"4K51 ""Rubezh"" coastal defense missile system",4K51 边界 岸防导弹系统
+unit,ussr_ai_coastal_asm_4k51_rubezh_1,"""Rubezh"" CDMS",4K51 边界
+unit,ussr_ai_coastal_asm_4k51_rubezh_2,CDMS,岸防导弹系统
+unit,ussr_ai_tbm_9k72_elbrus_0,"9K72 ""Elbrus"" tactical ballistic missile",9K72 厄尔布鲁士 战术弹道导弹
+unit,ussr_ai_tbm_9k72_elbrus_1,"""Elbrus"" TBM",9K72 厄尔布鲁士
+unit,ussr_ai_tbm_9k72_elbrus_2,TBM,战术弹道导弹
 unit,ussr_ai_tbm_9k720_k_iskander_0,"9K720 ""Iskander-K"" ground-launched cruise missile",9K720 伊斯坎德尔-K 陆基巡航导弹
 unit,ussr_ai_tbm_9k720_k_iskander_1,"""Iskander-K"" GLCM",伊斯坎德尔-K 陆基巡航导弹
 unit,ussr_ai_tbm_9k720_k_iskander_2,GLCM,陆基巡航导弹
 unit,us_ai_tbm_m752_lance_0,"MGM-52 ""Lance"" tactical ballistic missile",MGM-52 长矛 战术弹道导弹
 unit,us_ai_tbm_m752_lance_1,"""Lance"" TBM",MGM-52 长矛
-unit,us_ai_tbm_m752_lance,TBM,战术弹道导弹
+unit,us_ai_tbm_m752_lance_2,TBM,战术弹道导弹
+unit,us_ai_coastal_asm_hcds_harpoon_0,"HCDS ""Harpoon"" coastal defense missile system",“鱼叉”岸防导弹系统
+unit,us_ai_coastal_asm_hcds_harpoon_1,"""Harpoon"" CDMS",鱼叉 HCDS
+unit,us_ai_coastal_asm_hcds_harpoon_2,CDMS,岸防导弹系统
 unit,us_ai_sam_launcher_m901_0,"""Patriot"" SAM M901 launcher",M901 爱国者 发射车
 unit,us_ai_sam_launcher_m901_1,"""Patriot"" launcher",爱国者发射车
 unit,us_ai_sam_launcher_m901_2,SAM,地空导弹系统
@@ -16152,6 +16348,18 @@ unit,uk_arjun_mk1_shop,Arjun Mk 1,阿琼 Mk 1
 unit,uk_arjun_mk1_0,Arjun Mk 1,阿琼 Mk 1
 unit,uk_arjun_mk1_1,Arjun Mk 1,阿琼 Mk 1
 unit,uk_arjun_mk1_2,MBT,主战坦克
+unit,ussr_aero_nkl_26_shop,NKL-26,NKL-26
+unit,ussr_aero_nkl_26_0,NKL-26,NKL-26
+unit,ussr_aero_nkl_26_1,NKL-26,NKL-26
+unit,ussr_aero_nkl_26_2,Aerosled,气动雪橇
+unit,ussr_aero_nkl_26_42_shop,NKL-26-42,NKL-26-42
+unit,ussr_aero_nkl_26_42_0,NKL-26-42,NKL-26-42
+unit,ussr_aero_nkl_26_42_1,NKL-26-42,NKL-26-42
+unit,ussr_aero_nkl_26_42_2,Aerosled,气动雪橇
+unit,sw_aero_mr_vp_shop,MR-VP,MR-VP
+unit,sw_aero_mr_vp_0,MR-VP,MR-VP
+unit,sw_aero_mr_vp_1,MR-VP,MR-VP
+unit,sw_aero_mr_vp_2,Aerosled,气动雪橇
 unit,SHIPS_LANG_KEEP_IT_ALWAYS_FIRST,,
 weapon,weapons/cannon_am23_tu_95_turret,23 mm AM-23 cannon,23 毫米 AM-23 机炮
 weapon,weapons/cannon_am23_tu_95_turret/short,AM-23,AM-23
@@ -16229,6 +16437,8 @@ weapon,weapons/su_kh_35u,Kh-35U anti-ship missile,Kh-35U 反舰导弹
 weapon,weapons/su_kh_35u/short,Kh-35U,Kh-35U
 weapon,weapons/su_kh_35ue,Kh-35UE anti-ship missile,Kh-35UE 反舰导弹
 weapon,weapons/su_kh_35ue/short,Kh-35UE,Kh-35UE
+weapon,weapons/420mm_3m24,3M24 anti-ship missile,3M24 反舰导弹
+weapon,weapons/420mm_3m24/short,3M24,3M24
 weapon,weapons/su_kh_31a,Kh-31A anti-ship missile,Kh-31A 反舰导弹
 weapon,weapons/su_kh_31a/short,Kh-31A,Kh-31A
 weapon,weapons/su_kh_31ad,Kh-31AD anti-ship missile,Kh-31AD 反舰导弹
@@ -16280,7 +16490,9 @@ weapon,weapons/fr_as37_c_band/short,AS-37 C,AS-37 C
 weapon,weapons/fr_as37_armat,AS-37 ARMAT anti-radiation missiles,AS-37 ARMAT 反辐射导弹
 weapon,weapons/fr_as37_armat/short,AS-37 ARMAT,AS-37 ARMAT
 weapon,weapons/cn_ld10,LD-10 anti-radiation missiles,雷电-10 反辐射导弹
+weapon,weapons/cn_ld10_ejection,LD-10 anti-radiation missiles,LD-10 anti-radiation missiles
 weapon,weapons/cn_ld10/short,LD-10,雷电-10
+weapon,weapons/cn_ld10_ejection/short,LD-10,LD-10
 weapon,weapons/uk_alarm,ALARM anti-radiation missiles,ALARM 反辐射导弹
 weapon,weapons/uk_alarm/short,ALARM,ALARM
 weapon,weapons/cn_cm_102,CM-102 anti-radiation missiles,CM-102 反辐射导弹
@@ -16386,6 +16598,8 @@ weapon,weapons/gunBrowning30_turret,7.62 mm Browning machine gun,7.62 毫米 勃
 weapon,weapons/gunBrowning30_turret/short,AN/M2,AN/M2
 weapon,weapons/gunBrowning50_M3,12.7 mm M3 Browning machine gun,12.7 毫米 M3 勃朗宁 机枪
 weapon,weapons/gunBrowning50_M3/short,AN/M3,AN/M3
+weapon,weapons/gunFNBrowning13_2,13.2 mm Browning machine gun,13.2 毫米 勃朗宁 机枪
+weapon,weapons/gunFNBrowning13_2/short,13.2 Browning,13.2 勃朗宁
 weapon,weapons/gunFN_M3P,12.7 mm FN M3P machine gun,12.7 毫米 FN M3P 机枪
 weapon,weapons/gunFN_M3P/short,FN M3P,FN M3P
 weapon,weapons/gunfn_60_30,7.62 mm FN 60.30 machine gun,7.62 毫米 FN 60.30 型机枪
@@ -16658,13 +16872,13 @@ weapon,weapons/de_sc50_default/short,SC50,SC50
 weapon,weapons/de_sc250,250 kg SC250JA bomb,250 千克 SC260JA 炸弹
 weapon,weapons/de_sc250_default,250 kg SC250JA bomb,250 千克 250JA 型炸弹
 weapon,weapons/de_sc250_default/short,SC250,SC250
-weapon,weapons/de_sc250_ja,250 kg SC250 J/A depth charge bomb,250 kg SC250 J/A depth charge bomb
+weapon,weapons/de_sc250_ja,250 kg SC250 J/A depth charge bomb,250 千克 SC250 J/A 航空深水炸弹
 weapon,weapons/de_sc250_ja/short,SC250 J/A,SC250 J/A
-weapon,weapons/de_sc250_trialen_wasserbombe,250 kg SC250 J/A Trialen Wasserbombe depth charge bomb,250 kg SC250 J/A Trialen Wasserbombe depth charge bomb
+weapon,weapons/de_sc250_trialen_wasserbombe,250 kg SC250 J/A Trialen Wasserbombe depth charge bomb,250 千克 SC250 J/A 特里亚伦航空深水炸弹
 weapon,weapons/de_sc250_trialen_wasserbombe/short,SC250 J/A,SC250 J/A
-weapon,weapons/de_sc250_wasserbombe,250 kg SC250 J/A Wasserbombe depth charge bomb,250 kg SC250 J/A Wasserbombe depth charge bomb
+weapon,weapons/de_sc250_wasserbombe,250 kg SC250 J/A Wasserbombe depth charge bomb,250 千克 SC250 J/A 航空深水炸弹
 weapon,weapons/de_sc250_wasserbombe/short,SC250 J/A,SC250 J/A
-weapon,weapons/us_350lb_db_an_mk44,350 lb DB AN-MK44 depth charge,350 lb DB AN-MK44 depth charge
+weapon,weapons/us_350lb_db_an_mk44,350 lb DB AN-MK44 depth charge,350 磅 DB AN-MK44 深水炸弹
 weapon,weapons/us_350lb_db_an_mk44/short,AN-MK44,AN-MK44
 weapon,weapons/de_sc500,500 kg SC500K bomb,500 千克 SC500K 炸弹
 weapon,weapons/de_sc_ag300,300 kg SC AG bomb,300 千克 SC AG 炸弹
@@ -16673,6 +16887,14 @@ weapon,weapons/de_sc250_87,250 kg SC250JA bomb,250 千克 SC250JA 炸弹
 weapon,weapons/de_fx1400,PC 1400 X (Fritz X),PC 1400X 弗里茨 X
 weapon,weapons/de_hs_293a1,HS 293 A-1 guided bomb,HS 293 A-1 制导炸弹
 weapon,weapons/de_hs_293a1/short,HS 293 A-1,HS 293 A-1
+weapon,weapons/de_aim2000_iris_t,AIM-2000 IRIS-T air-to-air missiles,AIM-2000 IRIS-T 空对空导弹
+weapon,weapons/de_aim2000_iris_t/short,IRIS-T,AIM-2000
+weapon,weapons/de_aim2000_iris_t_default,AIM-2000 IRIS-T air-to-air missiles,AIM-2000 IRIS-T 空对空导弹
+weapon,weapons/de_aim2000_iris_t_default/short,IRIS-T,AIM-2000
+weapon,weapons/uk_aim132_asraam,AIM-132 ASRAAM air-to-air missiles,AIM-132 ASRAAM 空对空导弹
+weapon,weapons/uk_aim132_asraam/short,ASRAAM,AIM-132
+weapon,weapons/uk_aim132_asraam_default,AIM-132 ASRAAM air-to-air missiles,AIM-132 ASRAAM 空对空导弹
+weapon,weapons/uk_aim132_asraam_default/short,ASRAAM,AIM-132
 weapon,weapons/de_sc500_87,500 kg SC500K bomb,500 千克 SC500K 炸弹
 weapon,weapons/de_sc1800b,1800 kg SC1800B bomb,"1,800 千克 SC1800B 炸弹"
 weapon,weapons/de_sc1000,1000 kg SC1000L2 bomb,"1,000 千克 SC1000L2 炸弹"
@@ -16861,6 +17083,8 @@ weapon,weapons/us_cbu_58b,CBU-58/B Combined Effects Munition,CBU-58/B 综合效�
 weapon,weapons/us_cbu_58b/short,CBU-58/B,CBU-58/B
 weapon,weapons/us_cbu_87b,CBU-87/B Combined Effects Munition,CBU-87/B 综合效应弹药
 weapon,weapons/us_cbu_87b/short,CBU-87/B,CBU-87/B
+weapon,weapons/us_mk20_rockeye,Mk 20 Rockeye cluster bomb,Mk 20 石眼 集束炸弹
+weapon,weapons/us_mk20_rockeye/short,Mk 20 Rockeye,Mk 20 石眼
 weapon,weapons/uk_600lb_bl755,BL755 Combined Effects Munition,BL755 综合效应弹药
 weapon,weapons/uk_600lb_bl755/short,BL755,BL755
 weapon,weapons/fr_blg66_belouga,BLG66 Combined Effects Munition,BLG66 综合效应弹药
@@ -16996,6 +17220,8 @@ weapon,weapons/su_kab_500lg,500 kg KAB-500LG guided bomb,500 千克 KAB-500LG �
 weapon,weapons/su_kab_500lg/short,KAB-500LG,KAB-500LG
 weapon,weapons/su_kab_500lg_e,500 kg KAB-500LG-E guided bomb,500 千克 KAB-500LG-E 制导炸弹
 weapon,weapons/su_kab_500lg_e/short,KAB-500LG-E,KAB-500LG-E
+weapon,weapons/su_kab_500l_k,500 kg KAB-500L-K guided cluster bomb,500 千克 KAB-500L-K 制导集束炸弹
+weapon,weapons/su_kab_500l_k/short,KAB-500L-K,KAB-500L-K
 weapon,weapons/su_kab_250lg,250 kg KAB-250LG guided bomb,250 千克 KAB-250LG 制导炸弹
 weapon,weapons/su_kab_250lg/short,KAB-250LG,KAB-250LG
 weapon,weapons/su_kab_250lg_e,250 kg KAB-250LG-E guided bomb,250 千克 KAB-250LG-E 制导炸弹
@@ -17020,6 +17246,8 @@ weapon,weapons/su_umpk_3000,3000 kg FAB-3000 UMPK guided bomb,"3,000 千克 FAB-
 weapon,weapons/su_umpk_3000/short,FAB-3000 UMPK,FAB-3000 UMPK
 weapon,weapons/su_umpk_500m62,500 kg FAB-500M-62 UMPK guided bomb,500 千克 FAB-500M-62 UMPK 制导炸弹
 weapon,weapons/su_umpk_500m62/short,FAB-500 UMPK,FAB-500 UMPK
+weapon,weapons/su_umpk_rbk_500_shoab,500 kg RBK-500 UMPK guided cluster bomb,500 千克 RBK-500 UMPK 制导集束炸弹
+weapon,weapons/su_umpk_rbk_500_shoab/short,RBK-500 UMPK,RBK-500 UMPK
 weapon,weapons/fr_bgl_400,BGL-400 guided bomb,BGL 400 制导炸弹
 weapon,weapons/fr_bgl_400/short,BGL-400,BGL 400
 weapon,weapons/fr_bgl_1000,BGL-1000 guided bomb,BGL 1000 制导炸弹
@@ -17108,6 +17336,7 @@ weapon,weapons/fr_exocet_am39_block_2,Exocet AM39 Block 2 anti-ship missile,飞�
 weapon,weapons/fr_exocet_am39_block_2/short,AM39,AM39
 weapon,weapons/us_gbu_39,GBU-39/B (SDB I) guided bomb,GBU-39/B (SDB I) 制导炸弹
 weapon,weapons/us_gbu_39/short,GBU-39,GBU-39
+weapon,weapons/bru_61_bomb_pylon_gbu_39_x4/short,GBU-39 (internal),GBU-39 子弹药
 weapon,weapons/us_gbu_53,GBU-53 (SDB II) guided bomb,GBU-53 (SDB II) 制导炸弹
 weapon,weapons/us_gbu_53/short,GBU-53,GBU-53
 weapon,weapons/us_agm_123,AGM-123 Skipper missile,AGM-123 船长 导弹
@@ -17154,8 +17383,12 @@ weapon,weapons/us_500lb_gbu_54b_navy,GBU-54B LJDAM guided bomb,GBU-54B LJDAM 制
 weapon,weapons/us_500lb_gbu_54b_navy/short,GBU-54B LJDAM,GBU-54B LJDAM
 weapon,weapons/us_500lb_gbu_62_jdam_er,GBU-62 JDAM-ER guided bomb,GBU-62 JDAM-ER 制导炸弹
 weapon,weapons/us_500lb_gbu_62_jdam_er/short,GBU-62 JDAM-ER,GBU-62 JDAM-ER
+weapon,weapons/us_agm_154a_jsow,AGM-154A JSOW guided cluster bomb,AGM-154A 联合防区外武器 制导集束炸弹
+weapon,weapons/us_agm_154a_jsow/short,AGM-154A,AGM-154A
 weapon,weapons/us_agm_154a1_jsow,AGM-154A1 JSOW guided bomb,AGM-154A1 联合防区外武器
 weapon,weapons/us_agm_154a1_jsow/short,AGM-154A1,AGM-154A1
+weapon,weapons/us_agm_154c1_jsow,AGM-154C1 JSOW guided bomb,AGM-154C1 JSOW guided bomb
+weapon,weapons/us_agm_154c1_jsow/short,AGM-154C1,AGM-154C1
 weapon,weapons/us_500lb_gbu_62_ljdam_er,GBU-62 LJDAM-ER guided bomb,GBU-62 LJDAM-ER 激光制导炸弹
 weapon,weapons/us_500lb_gbu_62_ljdam_er/short,GBU-62 LJDAM-ER,GBU-62 LJDAM-ER
 weapon,weapons/us_2000lb_gbu_64_jdam_er,GBU-64 JDAM-ER guided bomb,GBU-64 JDAM-ER 制导炸弹
@@ -17382,6 +17615,8 @@ weapon,weapons/rs_plab_350m_73,PLAB-350 M73 incendiary bomb,PLAB-350 M73 燃烧�
 weapon,weapons/rs_plab_350m_73/short,PLAB-350,PLAB-350
 weapon,weapons/rs_500l_j_22,Drop tank (500 liters),可抛副油箱 (500 升)
 weapon,weapons/rs_500l_j_22/short,Drop tank,副油箱
+weapon,weapons/rs_asvl_500_datalink_pod,ASVL-500 Data Link pod,ASVL-500 数据链吊舱
+weapon,weapons/rs_asvl_500_datalink_pod/short,ASVL-500,ASVL-500
 weapon,weapons/cn_k_pzs_01_targeting_pod,K/PZS-01 targeting pod,K/PZS-01 瞄准吊舱
 weapon,weapons/cn_k_pzs_01_targeting_pod/short,K/PZS-01,K/PZS-01
 weapon,weapons/cn_k_adc03a_targeting_pod,K/ADC03A targeting pod,K/ADC03A 瞄准吊舱
@@ -18578,6 +18813,8 @@ weapon,weapons/zippo_flamethrower,Flamethrower,火焰喷射器
 weapon,weapons/gunMG3,7.62 mm MG3 machine gun,7.62 毫米 MG 3 机枪
 weapon,weapons/gunMG3/short,MG3,MG3
 weapon,weapons/7_62mm_DT_user_machinegun,7.62 mm DT machine gun,7.62 毫米 DT 机枪
+weapon,weapons/7_62mm_dt_aero_user_machinegun,7.62 mm DT machine gun,7.62 毫米 DT 机枪
+weapon,7_62mm_DT_aero/name,Universal,通用
 weapon,weapons/120mm_M58_user_cannon,120 mm M58 cannon,120 毫米 M58 坦克炮
 weapon,weapons/105mm_M68A1_user_cannon,105 mm M68A1 cannon,105 毫米 M68A1 坦克炮
 weapon,weapons/105mm_M68A1_IP_user_cannon,105 mm M68A1 cannon,105 毫米 M68A1 坦克炮
@@ -19472,6 +19709,7 @@ weapon,weapons/57mm_ub_16_user_cannon,57-mm UB-16,57 毫米 UB-16 火箭发射�
 weapon,weapons/158mm_NB_Wf_41_rocket_launcher,150 mm Wgr.41 Spr rocket,150 毫米 Wgr.41 Spr. 火箭弹
 weapon,weapons/82mm_M8_rocket_launcher,82 mm M-8 rocket,82 毫米 M-8 火箭弹
 weapon,weapons/82mm_m8_launcher_user_cannon,82 mm M-8 rocket,82 毫米 M8 火箭弹
+weapon,weapons/82mm_m8_launcher_nkl_26_user_cannon,82 mm M-8 rocket,82 毫米 M8 火箭弹
 weapon,weapons/cannonM5,75 mm T13E1 cannon,75 毫米 T13E1 火炮
 weapon,weapons/cannonM5/short,T13E1,T13E1
 weapon,weapons/cannonT13E1,75 mm T13E1 cannon,75 毫米 T13E1 火炮
@@ -19565,7 +19803,7 @@ weapon,explosiveType/napalm,Napalm-B,凝固汽油-B
 weapon,explosiveType/napalm_gel,Napalm,凝固汽油
 weapon,explosiveType/sks,CKC,SKS
 weapon,explosiveType/fp_02,FP 02,FP 02
-weapon,explosiveType/oktogel,Oktogel,奥梯
+weapon,explosiveType/octogel,Oktogel,奥梯
 weapon,explosiveType/aerea_64057,Aerea 64057,Aerea 64057
 weapon,explosiveType/pentolite,Pentolite,彭托利特炸药
 weapon,explosiveType/trinalite,Trinalite,梯铝炸药
@@ -19616,6 +19854,7 @@ weapon,explosiveType/np_15,Np.15,Np.15
 weapon,explosiveType/petn,PETN,太安
 weapon,explosiveType/ocfol,OKFOL,OKFOL
 weapon,explosiveType/clx_663,CLX663,CLX663
+weapon,explosiveType/pbxp_31,PBXP-31,PBXP-31
 weapon,explosiveType/octol,Octol,奥梯
 weapon,explosiveType/hmx,HMX,奥克托今
 weapon,explosiveType/lx14,LX-14,LX-14
@@ -20029,7 +20268,7 @@ weapon,127mm_mim72e,MIM-72E,MIM-72E
 weapon,il_derby_sam,I-Derby SR,I-DERBY SR
 weapon,il_python_5_sam,Python 5,怪蛇 5
 weapon,il_derby_er_sam,I-Derby ER,I-DERBY ER
-weapon,us_aim_9x_block_2,AIM-9X Block II,AIM-9X Block II
+weapon,us_aim_9x_block_2,AIM-9X-2,AIM-9X-2
 weapon,us_aim_120c_7_sam,AIM-120C-7,AIM-120C-7
 weapon,weapons/127mm_tc_1l_rocket_launcher_user_cannon,AAM TC-1L,TC-1L 近程防空导弹
 weapon,weapons/127mm_tc_1l_rocket_launcher_user_cannon/short,TC-1L,TC-1L
@@ -20091,6 +20330,12 @@ weapon,weapons/110mm_Spike_kf_41_rocket_launchr_user_cannon,Spike-LR II anti-tan
 weapon,weapons/110mm_Spike_kf_41_rocket_launchr_user_cannon/short,Spike-LR II,长钉-LR II
 weapon,weapons/110mm_mells_rocket_launchr_user_cannon,Spike-LR II anti-tank guided missile,长钉-LR II 反坦克导弹
 weapon,weapons/110mm_mells_rocket_launchr_user_cannon/short,Spike-LR II,长钉-LR II
+weapon,weapons/140mm_red_arrow_12_rocket_launchr_user_cannon,Red Arrow 12 anti-tank guided missile,红箭-12 反坦克导弹
+weapon,weapons/140mm_red_arrow_12_rocket_launchr_user_cannon/short,Red Arrow 12,红箭-12
+weapon,weapons/140mm_hj_12/short,HJ-12,红箭-12
+weapon,140mm_hj_12,HJ-12,红箭-12
+weapon,140mm_mpm_mr,MPM-MR,MPM-MR
+weapon,weapons/140mm_mpm_mr_rocket_launchr_user_cannon,MPM-MR anti-tank guided missile,MPM-MR 反坦克导弹
 weapon,weapons/110mm_spike_lr2/short,Spike-LR II,长钉-LR II
 weapon,110mm_spike_mr,Spike-MR,长钉-MR
 weapon,weapons/110mm_spike_mr/short,Spike-MR,长钉-MR
@@ -20663,6 +20908,8 @@ weapon,weapons/cannonJGAU4,20 mm GAU-4 cannon,20 毫米 GAU-4 机炮
 weapon,weapons/cannonJGAU4/short,GAU-4,GAU-4
 weapon,weapons/cannonGAU4_default,20 mm GAU-4 cannon,20 毫米 GAU-4 机炮
 weapon,weapons/cannonGAU4_default/short,GAU-4,GAU-4
+weapon,weapons/cannonGAU_22A,25 mm GAU-22/A cannon,25 毫米 GAU-22/A 机炮
+weapon,weapons/cannonGAU_22A/short,GAU-22/A,GAU-22/A
 weapon,weapons/cannonLR30,30 mm LR30 cannon,30 毫米 LR30 机炮
 weapon,weapons/cannonLR30/short,LR30,LR30
 weapon,weapons/cannonGAU_13A,30 mm GAU-13/A cannon,30 毫米 GAU-13/A 机炮
@@ -20781,9 +21028,13 @@ weapon,weapons/us_aim7f_sparrow_fa_18/short,AIM-7F,AIM-7F
 weapon,weapons/us_aim7m_sparrow_f_14,AIM-7M Sparrow air-to-air missiles,AIM-7M 麻雀 空对空导弹
 weapon,weapons/us_aim7m_sparrow_f_14/short,AIM-7M,AIM-7M
 weapon,weapons/us_aim7m_sparrow_f_15,AIM-7M Sparrow air-to-air missiles,AIM-7M 麻雀 空对空导弹
+weapon,weapons/us_aim7m_sparrow_f_15_ejection,AIM-7M Sparrow air-to-air missiles,AIM-7M Sparrow air-to-air missiles
 weapon,weapons/us_aim7m_sparrow_f_15/short,AIM-7M,AIM-7M
+weapon,weapons/us_aim7m_sparrow_f_15_ejection/short,AIM-7M,AIM-7M
 weapon,weapons/us_aim7m_sparrow_f_15_default,AIM-7M Sparrow air-to-air missiles,AIM-7M 麻雀 空对空导弹
+weapon,weapons/us_aim7m_sparrow_f_15_ejection_default,AIM-7M Sparrow air-to-air missiles,AIM-7M Sparrow air-to-air missiles
 weapon,weapons/us_aim7m_sparrow_f_15_default/short,AIM-7M,AIM-7M
+weapon,weapons/us_aim7m_sparrow_f_15_ejection_default/short,AIM-7M,AIM-7M
 weapon,weapons/us_aim7m_sparrow_f_16,AIM-7M Sparrow air-to-air missiles,AIM-7M 麻雀 空对空导弹
 weapon,weapons/us_aim7m_sparrow_f_16/short,AIM-7M,AIM-7M
 weapon,weapons/us_aim7m_sparrow_f_16_default,AIM-7M Sparrow air-to-air missiles,AIM-7M 麻雀 空对空导弹
@@ -20801,9 +21052,13 @@ weapon,weapons/uk_skyflash_aim_7_dogfight/short,Skyflash (DF),天闪 格斗型
 weapon,weapons/uk_skyflash_aim_7_dogfight_default,Skyflash (Dogfight) air-to-air missiles,天闪 (格斗型) 空对空导弹
 weapon,weapons/uk_skyflash_aim_7_dogfight_default/short,Skyflash (DF),天闪 格斗型
 weapon,weapons/uk_skyflash_aim_7_dogfight_tornado,Skyflash (Dogfight) air-to-air missiles,天闪 (格斗型) 空对空导弹
+weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_ejection,Skyflash (Dogfight) air-to-air missiles,Skyflash (Dogfight) air-to-air missiles
 weapon,weapons/uk_skyflash_aim_7_dogfight_tornado/short,Skyflash (DF),天闪 格斗型
+weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_ejection/short,Skyflash (DF),Skyflash (DF)
 weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_default,Skyflash (Dogfight) air-to-air missiles,天闪 (格斗型) 空对空导弹
+weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default,Skyflash (Dogfight) air-to-air missiles,Skyflash (Dogfight) air-to-air missiles
 weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_default/short,Skyflash (DF),天闪 格斗型
+weapon,weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default/short,Skyflash (DF),Skyflash (DF)
 weapon,weapons/uk_skyflash_temp,Skyflash SuperTEMP air-to-air missiles,天闪 超级 TEMP 空对空导弹
 weapon,weapons/uk_skyflash_temp/short,Skyflash SuperTEMP,天闪 超级 TEMP
 weapon,weapons/swd_rb71,RB71 (Dogfight) air-to-air missiles,Rb 71 (格斗型) 空对空导弹
@@ -20828,6 +21083,10 @@ weapon,weapons/us_aim9p4_sidewinder,AIM-9P-4 Sidewinder air-to-air missiles,AIM-
 weapon,weapons/us_aim9p4_sidewinder/short,AIM-9P-4,AIM-9P-4
 weapon,weapons/us_aim9p4_sidewinder_default,AIM-9P-4 Sidewinder air-to-air missiles,AIM-9P-4 响尾蛇 空对空导弹
 weapon,weapons/us_aim9p4_sidewinder_default/short,AIM-9P-4,AIM-9P-4
+weapon,weapons/us_aim9p5_sidewinder,AIM-9P-5 Sidewinder air-to-air missiles,AIM-9P-5 响尾蛇 空对空导弹
+weapon,weapons/us_aim9p5_sidewinder/short,AIM-9P-5,AIM-9P-5
+weapon,weapons/us_aim9p5_sidewinder_default,AIM-9P-5 Sidewinder air-to-air missiles,AIM-9P-5 响尾蛇 空对空导弹
+weapon,weapons/us_aim9p5_sidewinder_default/short,AIM-9P-5,AIM-9P-5
 weapon,weapons/us_aim9p_sidewinder,AIM-9P Sidewinder air-to-air missiles,AIM-9P 响尾蛇 空对空导弹
 weapon,weapons/us_aim9p_sidewinder/short,AIM-9P,AIM-9P
 weapon,weapons/us_aim9p_sidewinder_default,AIM-9P Sidewinder air-to-air missiles,AIM-9P 响尾蛇 空对空导弹
@@ -20881,17 +21140,27 @@ weapon,weapons/us_aim_54c_plus/short,AIM-54C+,AIM-54C+
 weapon,weapons/us_aim_54c_plus_default,AIM-54C+ Phoenix air-to-air missiles,AIM-54C+ 不死鸟 空对空导弹
 weapon,weapons/us_aim_54c_plus_default/short,AIM-54C+,AIM-54C+
 weapon,weapons/us_aim_120a,AIM-120A AMRAAM air-to-air missiles,AIM-120A AMRAAM 空对空导弹
+weapon,weapons/us_aim_120a_ejection,AIM-120A AMRAAM air-to-air missiles,AIM-120A AMRAAM 空对空导弹
 weapon,weapons/us_aim_120a/short,AIM-120A,AIM-120A
+weapon,weapons/us_aim_120a_ejection/short,AIM-120A,AIM-120A
 weapon,weapons/us_aim_120a_default,AIM-120A AMRAAM air-to-air missiles,AIM-120A AMRAAM 空对空导弹
+weapon,weapons/us_aim_120a_ejection_default,AIM-120A AMRAAM air-to-air missiles,AIM-120A AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120a_default/short,AIM-120A,AIM-120A
+weapon,weapons/us_aim_120a_ejection_default/short,AIM-120A,AIM-120A
 weapon,weapons/us_aim_120b_default,AIM-120B AMRAAM air-to-air missiles,AIM-120B AMRAAM 空对空导弹
+weapon,weapons/us_aim_120b_ejection_default,AIM-120B AMRAAM air-to-air missiles,AIM-120B AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120b_default/short,AIM-120B,AIM-120B
+weapon,weapons/us_aim_120b_ejection_default/short,AIM-120B,AIM-120B
 weapon,weapons/us_aim_120b,AIM-120B AMRAAM air-to-air missiles,AIM-120B AMRAAM 空对空导弹
+weapon,weapons/us_aim_120b_ejection,AIM-120B AMRAAM air-to-air missiles,AIM-120B AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120b/short,AIM-120B,AIM-120B
+weapon,weapons/us_aim_120b_ejection/short,AIM-120B,AIM-120B
 weapon,weapons/us_aim_120b_bol_pod,AIM-120B AMRAAM air-to-air missiles,AIM-120B AMRAAM 空对空导弹
 weapon,weapons/us_aim_120b_bol_pod/short,AIM-120B,AIM-120B
 weapon,weapons/us_aim_120c_5,AIM-120C-5 AMRAAM air-to-air missiles,AIM-120C-5 AMRAAM 空对空导弹
+weapon,weapons/us_aim_120c_5_ejection,AIM-120C-5 AMRAAM air-to-air missiles,AIM-120C-5 AMRAAM 空对空导弹
 weapon,weapons/us_aim_120c_5/short,AIM-120C-5,AIM-120C-5
+weapon,weapons/us_aim_120c_5_ejection/short,AIM-120C-5,AIM-120C-5
 weapon,weapons/us_aim_120c_7,AIM-120C-7 AMRAAM air-to-air missiles,AIM-120C-7 AMRAAM 空对空导弹
 weapon,weapons/us_aim_120c_7/short,AIM-120C-7,AIM-120C-7
 weapon,weapons/us_aim_120c_7_default,AIM-120C-7 AMRAAM air-to-air missiles,AIM-120C-7 AMRAAM 空对空导弹
@@ -20899,19 +21168,29 @@ weapon,weapons/us_aim_120c_7_default/short,AIM-120C-7,AIM-120C-7
 weapon,weapons/us_aim_120c_7_sam,AIM-120C-7 surface-to-air missiles,AIM-120C-7 地对空导弹
 weapon,weapons/us_aim_120c_7_sam/short,AIM-120C-7,AIM-120C-7
 weapon,weapons/us_aim_120c_5_default,AIM-120C-5 AMRAAM air-to-air missiles,AIM-120C-5 AMRAAM 空对空导弹
+weapon,weapons/us_aim_120c_5_ejection_default,AIM-120C-5 AMRAAM air-to-air missiles,AIM-120C-5 AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120c_5_default/short,AIM-120C-5,AIM-120C-5
+weapon,weapons/us_aim_120c_5_ejection_default/short,AIM-120C-5,AIM-120C-5
 weapon,weapons/us_aim_120b_switzerland,Flz Lwl LL 97 AMRAAM air-to-air missiles,Flz Lwl LL 97 先进中程空对空导弹
 weapon,weapons/us_aim_120b_switzerland/short,Flz Lwl LL 97 AMRAAM,Flz Lwl LL 97 AMRAAM
 weapon,weapons/us_aim_120b_default_switzerland,Flz Lwl LL 97 AMRAAM air-to-air missiles,Flz Lwl LL 97 先进中程空对空导弹
+weapon,weapons/us_aim_120b_ejection_default_switzerland,Flz Lwl LL 97 AMRAAM air-to-air missiles,Flz Lwl LL 97 AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120b_default_switzerland/short,Flz Lwl LL 97 AMRAAM,Flz Lwl LL 97 AMRAAM
+weapon,weapons/us_aim_120b_ejection_default_switzerland/short,Flz Lwl LL 97 AMRAAM,Flz Lwl LL 97 AMRAAM
 weapon,weapons/us_aim_120c_5_switzerland,Flz Lwl LL 97 AMRAAM 120C-5 air-to-air missiles,Flz Lwl LL 97 先进中程空对空导弹 120C-5
 weapon,weapons/us_aim_120c_5_switzerland/short,Flz Lwl LL 97 AMRAAM 120C-5,Flz Lwl LL 97 AMRAAM 120C-5
 weapon,weapons/us_aim_120c_5_default_switzerland,Flz Lwl LL 97 AMRAAM 120C-5 air-to-air missiles,Flz Lwl LL 97 先进中程空对空导弹 120C-5
+weapon,weapons/us_aim_120c_5_ejection_default_switzerland,Flz Lwl LL 97 AMRAAM 120C-5 air-to-air missiles,Flz Lwl LL 97 AMRAAM 120C-5 air-to-air missiles
 weapon,weapons/us_aim_120c_5_default_switzerland/short,Flz Lwl LL 97 AMRAAM 120C-5,Flz Lwl LL 97 AMRAAM 120C-5
+weapon,weapons/us_aim_120c_5_ejection_default_switzerland/short,Flz Lwl LL 97 AMRAAM 120C-5,Flz Lwl LL 97 AMRAAM 120C-5
 weapon,weapons/us_aim_120d,AIM-120D AMRAAM air-to-air missiles,AIM-120D AMRAAM 空对空导弹
+weapon,weapons/us_aim_120d_ejection,AIM-120D AMRAAM air-to-air missiles,AIM-120D AMRAAM 空对空导弹
 weapon,weapons/us_aim_120d/short,AIM-120D,AIM-120D
+weapon,weapons/us_aim_120d_ejection/short,AIM-120D,AIM-120D
 weapon,weapons/us_aim_120d_default,AIM-120D AMRAAM air-to-air missiles,AIM-120D AMRAAM 空对空导弹
+weapon,weapons/us_aim_120d_ejection_default,AIM-120D AMRAAM air-to-air missiles,AIM-120D AMRAAM air-to-air missiles
 weapon,weapons/us_aim_120d_default/short,AIM-120D,AIM-120D
+weapon,weapons/us_aim_120d_ejection_default/short,AIM-120D,AIM-120D
 weapon,weapons/uk_fireflash,Fireflash air-to-air missiles,火闪 空对空导弹
 weapon,weapons/uk_fireflash/short,Fireflash,火闪
 weapon,weapons/uk_sraam,SRAAM air-to-air missiles,SRAAM 空对空导弹
@@ -20924,18 +21203,24 @@ weapon,weapons/il_shafrir_2,Shafrir 2 air-to-air missiles,蜻蜓 2 空对空导�
 weapon,weapons/il_shafrir_2/short,Shafrir 2,蜻蜓 2
 weapon,weapons/il_shafrir_2_default,Shafrir 2 air-to-air missiles,蜻蜓 2 空对空导弹
 weapon,weapons/il_shafrir_2_default/short,Shafrir 2,蜻蜓 2
-weapon,weapons/il_pyton_3,Python 3 air-to-air missiles,怪蛇 3 空对空导弹
-weapon,weapons/il_pyton_3/short,Python 3,怪蛇 3
-weapon,weapons/il_pyton_3_default,Python 3 air-to-air missiles,怪蛇 3 空对空导弹
-weapon,weapons/il_pyton_3_default/short,Python 3,怪蛇 3
-weapon,weapons/il_pyton_4,Python 4 air-to-air missiles,怪蛇 4 空对空导弹
-weapon,weapons/il_pyton_4/short,Python 4,怪蛇 4
+weapon,weapons/il_python_3,Python 3 air-to-air missiles,怪蛇 3 空对空导弹
+weapon,weapons/il_python_3/short,Python 3,怪蛇 3
+weapon,weapons/il_python_3_default,Python 3 air-to-air missiles,怪蛇 3 空对空导弹
+weapon,weapons/il_python_3_default/short,Python 3,怪蛇 3
+weapon,weapons/il_python_4,Python 4 air-to-air missiles,怪蛇 4 空对空导弹
+weapon,weapons/il_python_4/short,Python 4,怪蛇 4
 weapon,weapons/il_python_5_sam,Python 5 air-to-air missiles,怪蛇 5 空对空导弹
 weapon,weapons/il_python_5_sam/short,Python 5,怪蛇 5
+weapon,weapons/il_python_5,Python 5 air-to-air missiles,怪蛇 5 空对空导弹
+weapon,weapons/il_python_5/short,Python 5,怪蛇 5
+weapon,weapons/il_python_5_default,Python 5 air-to-air missiles,怪蛇 5 空对空导弹
+weapon,weapons/il_python_5_default/short,Python 5,怪蛇 5
 weapon,weapons/il_derby_er_sam,I-Derby ER surface-to-air missiles,I-DERBY ER 地对空导弹
 weapon,weapons/il_derby_er_sam/short,I-Derby ER,I-DERBY ER
 weapon,weapons/il_derby,Derby air-to-air missiles,DERBY 空对空导弹
+weapon,weapons/il_derby_ejection,Derby air-to-air missiles,Derby air-to-air missiles
 weapon,weapons/il_derby/short,Derby,DERBY
+weapon,weapons/il_derby_ejection/short,Derby,Derby
 weapon,weapons/il_derby_sam,I-Derby SR surface-to-air missiles,I-DERBY 短程地对空导弹
 weapon,weapons/il_derby_sam/short,I-Derby SR,I-DERBY SR
 weapon,weapons/il_derby_default,Derby air-to-air missiles,DERBY 空对空导弹
@@ -20961,10 +21246,12 @@ weapon,us_aim9p_sidewinder,AIM-9P,AIM-9P
 weapon,us_aim9m_sidewinder,AIM-9M,AIM-9M
 weapon,us_aim9m_sidewinder_default,AIM-9M,AIM-9M
 weapon,us_aim9m_sidewinder_bol_pod,AIM-9M,AIM-9M
+weapon,us_aim9x_sidewinder,AIM-9X,AIM-9X
+weapon,us_aim9x_block_2_sidewinder,AIM-9X-2,AIM-9X-2
 weapon,weapons/us_aim_9x,AIM-9X Sidewinder air-to-air missiles,AIM-9X 响尾蛇 空对空导弹
 weapon,weapons/us_aim_9x/short,AIM-9X,AIM-9X
-weapon,weapons/us_aim_9x_block_2,AIM-9X Block 2 Sidewinder air-to-air missiles,AIM-9X Block 2 响尾蛇 空对空导弹
-weapon,weapons/us_aim_9x_block_2/short,AIM-9X Block 2,AIM-9X Block 2
+weapon,weapons/us_aim_9x_block_2,AIM-9X Block II Sidewinder air-to-air missiles,AIM-9X Block II 响尾蛇 空对空导弹
+weapon,weapons/us_aim_9x_block_2/short,AIM-9X-2,AIM-9X-2
 weapon,su_r_73,R-73,R-73
 weapon,su_r_73/short,R-73,R-73
 weapon,su_r_73_default,R-73,R-73
@@ -21011,6 +21298,14 @@ weapon,weapons/su_r_73e,R-73E air-to-air missiles,R-73E 空对空导弹
 weapon,weapons/su_r_73e/short,R-73E,R-73E
 weapon,weapons/su_r_73e_default,R-73E air-to-air missiles,R-73E 空对空导弹
 weapon,weapons/su_r_73e_default/short,R-73E,R-73E
+weapon,weapons/su_r_74m,R-74M air-to-air missiles,R-74M 空对空导弹
+weapon,weapons/su_r_74m/short,R-74M,R-74M
+weapon,weapons/su_r_74m_default,R-74M air-to-air missiles,R-74M air-to-air missiles
+weapon,weapons/su_r_74m_default/short,R-74M,R-74M
+weapon,weapons/su_r_74m2,R-74M2 air-to-air missiles,R-74M2 空对空导弹
+weapon,weapons/su_r_74m2/short,R-74M2,R-74M2
+weapon,weapons/su_r_74m2_default,R-74M2 air-to-air missiles,R-74M2 空对空导弹
+weapon,weapons/su_r_74m2_default/short,R-74M2,R-74M2
 weapon,weapons/su_r_77,R-77 air-to-air missiles,R-77 空对空导弹
 weapon,weapons/su_r_77/short,R-77,R-77
 weapon,weapons/su_r_77_default,R-77 air-to-air missiles,R-77 空对空导弹
@@ -21019,6 +21314,10 @@ weapon,weapons/su_rvv_ae,RVV-AE air-to-air missiles,RVV-AE 空对空导弹
 weapon,weapons/su_rvv_ae/short,RVV-AE,RVV-AE
 weapon,weapons/su_rvv_ae_default,RVV-AE air-to-air missiles,RVV-AE 空对空导弹
 weapon,weapons/su_rvv_ae_default/short,RVV-AE,RVV-AE
+weapon,weapons/su_rvv_md,RVV-MD air-to-air missiles,RVV-MD 空对空导弹
+weapon,weapons/su_rvv_md/short,RVV-MD,RVV-MD
+weapon,weapons/su_rvv_md2,RVV-MD2 air-to-air missiles,RVV-MD2 air-to-air missiles
+weapon,weapons/su_rvv_md2/short,RVV-MD2,RVV-MD2
 weapon,weapons/su_r_77_1,R-77-1 air-to-air missiles,R-77-1 空对空导弹
 weapon,weapons/su_r_77_1/short,R-77-1,R-77-1
 weapon,weapons/su_r_77_1_default,R-77-1 air-to-air missiles,R-77-1 空对空导弹
@@ -21061,6 +21360,12 @@ weapon,weapons/us_aim9m_sidewinder_default,AIM-9M Sidewinder air-to-air missiles
 weapon,weapons/us_aim9m_sidewinder_default/short,AIM-9M,AIM-9M
 weapon,weapons/us_aim9m_sidewinder_bol_pod,AIM-9M Sidewinder air-to-air missiles,AIM-9M 响尾蛇 空对空导弹
 weapon,weapons/us_aim9m_sidewinder_bol_pod/short,AIM-9M,AIM-9M
+weapon,weapons/us_aim9x_sidewinder,AIM-9X Sidewinder air-to-air missiles,AIM-9X 响尾蛇 空对空导弹
+weapon,weapons/us_aim9x_sidewinder/short,AIM-9X,AIM-9X
+weapon,weapons/us_aim9x_block_2_sidewinder,AIM-9X Block II Sidewinder air-to-air missiles,AIM-9X Block II 响尾蛇 空对空导弹
+weapon,weapons/us_aim9x_block_2_sidewinder/short,AIM-9X-2,AIM-9X-2
+weapon,weapons/us_aim9x_block_2_sidewinder_default,AIM-9X Block II Sidewinder air-to-air missiles,AIM-9X Block II 响尾蛇 空对空导弹
+weapon,weapons/us_aim9x_block_2_sidewinder_default/short,AIM-9X-2,AIM-9X-2
 weapon,weapons/us_aim9l_i_1_sidewinder,AIM-9L/I-1 Sidewinder air-to-air missiles,AIM-9L/I-1 响尾蛇 空对空导弹
 weapon,weapons/us_aim9l_i_1_sidewinder/short,AIM-9L/I-1,AIM-9L/I-1
 weapon,weapons/us_aim9l_i_1_sidewinder_default,AIM-9L/I-1 Sidewinder air-to-air missiles,AIM-9L/I-1 响尾蛇 空对空导弹
@@ -21073,6 +21378,20 @@ weapon,weapons/ir_sedjil,Sedjeel air-to-air missiles,投石 空对空导弹
 weapon,weapons/ir_sedjil/short,Sedjeel,投石
 weapon,weapons/ir_fakour_90,Fakour-90 air-to-air missiles,思想-90 空对空导弹
 weapon,weapons/ir_fakour_90/short,Fakour-90,思想-90
+weapon,weapons/ir_yasin,Yasin guided bomb,亚辛 制导炸弹
+weapon,weapons/ir_yasin/short,Yasin,亚辛
+weapon,weapons/ir_qadr,Qadr guided bomb,盖得尔 制导炸弹
+weapon,weapons/ir_qadr/short,Qadr,盖得尔
+weapon,weapons/ir_bina,Bina guided missile,洞察者 导弹
+weapon,weapons/ir_bina/short,Bina,洞察者
+weapon,weapons/ir_fadak_1,Fadak-1 rockets,法达克-1 火箭弹
+weapon,weapons/ir_fadak_1/short,Fadak-1,法达克-1
+weapon,weapons/ir_kosar,Kosar rockets,考萨尔 火箭弹
+weapon,weapons/ir_kosar/short,Kosar,考萨尔
+weapon,weapons/ir_shafagh,Shafagh rockets,沙法赫 火箭弹
+weapon,weapons/ir_shafagh/short,Shafagh,沙法赫
+weapon,weapons/ir_oghab_11_targeting_pod,Oghab-11 targeting pod,鹰-11 瞄准吊舱
+weapon,weapons/ir_oghab_11_targeting_pod/short,Oghab-11,鹰-11
 weapon,weapons/swd_rb74,RB 74 air-to-air missiles,Rb 74 空对空导弹
 weapon,weapons/swd_rb74/short,RB 74,Rb 74
 weapon,weapons/swd_rb74_default,RB 74 air-to-air missiles,Rb 74 空对空导弹
@@ -21085,6 +21404,10 @@ weapon,weapons/swd_rb74m_default,RB 74(M) air-to-air missiles,Rb 74(M) 空对空
 weapon,weapons/swd_rb74m_default/short,RB 74(M),Rb 74(M)
 weapon,weapons/swd_rb74m_bol_pod,RB 74(M) air-to-air missiles,Rb 74(M) 空对空导弹
 weapon,weapons/swd_rb74m_bol_pod/short,RB 74(M),Rb 74(M)
+weapon,weapons/swd_rb98,RB 98 air-to-air missiles,RB 98 空对空导弹
+weapon,weapons/swd_rb98/short,RB 98,RB 98
+weapon,weapons/swd_rb98_default,RB 98 air-to-air missiles,RB 98 空对空导弹
+weapon,weapons/swd_rb98_default/short,RB 98,RB 98
 weapon,weapons/us_aim9e_sidewinder,AIM-9E Sidewinder air-to-air missiles,AIM-9E 响尾蛇 空对空导弹
 weapon,weapons/us_aim9e_sidewinder/short,AIM-9E,AIM-9E
 weapon,weapons/us_aim9e_sidewinder_default,AIM-9E Sidewinder air-to-air missiles,AIM-9E 响尾蛇 空对空导弹
@@ -21136,9 +21459,17 @@ weapon,weapons/fr_matra_super_530d/short,Matra Super 530D,超级 530D
 weapon,weapons/fr_matra_super_530d_default,Matra Super 530D air-to-air missiles,超级 530D 空对空导弹
 weapon,weapons/fr_matra_super_530d_default/short,Matra Super 530D,超级 530D
 weapon,weapons/fr_mica_em,MICA-EM air-to-air missiles,MICA-EM 空对空导弹
+weapon,weapons/fr_mica_em_ejection,MICA-EM air-to-air missiles,MICA-EM air-to-air missiles
 weapon,weapons/fr_mica_em/short,MICA-EM,MICA-EM
+weapon,weapons/fr_mica_em_ejection/short,MICA-EM,MICA-EM
 weapon,weapons/fr_mica_em_default,MICA-EM air-to-air missiles,MICA-EM 空对空导弹
 weapon,weapons/fr_mica_em_default/short,MICA-EM,MICA-EM
+weapon,weapons/fr_mica_ir,MICA-IR air-to-air missiles,MICA-IR 空对空导弹
+weapon,weapons/fr_mica_ir_ejection,MICA-IR air-to-air missiles,MICA-IR air-to-air missiles
+weapon,weapons/fr_mica_ir/short,MICA-IR,MICA-IR
+weapon,weapons/fr_mica_ir_ejection/short,MICA-IR,MICA-IR
+weapon,weapons/fr_mica_ir_default,MICA-IR air-to-air missiles,MICA-IR 空对空导弹
+weapon,weapons/fr_mica_ir_default/short,MICA-IR,MICA-IR
 weapon,weapons/su_r_3s,R-3S air-to-air missiles,R-3S 空对空导弹
 weapon,weapons/su_r_3s/short,R-3S,R-3S
 weapon,weapons/su_r_3r,R-3R air-to-air missiles,R-3R 空对空导弹
@@ -21167,10 +21498,16 @@ weapon,weapons/cn_pl8b,PL-8B air-to-air missiles,霹雳-8B 空对空导弹
 weapon,weapons/cn_pl8b/short,PL-8B,霹雳-8B
 weapon,weapons/cn_pl8b_default,PL-8B air-to-air missiles,霹雳-8B 空对空导弹
 weapon,weapons/cn_pl8b_default/short,PL-8B,霹雳-8B
+weapon,weapons/cn_pl10,PL-10 air-to-air missiles,霹雳-10 空对空导弹
+weapon,weapons/cn_pl10/short,PL-10,霹雳-10
+weapon,weapons/cn_pl10_default,PL-10 air-to-air missiles,霹雳-10 空对空导弹
+weapon,weapons/cn_pl10_default/short,PL-10,霹雳-10
 weapon,weapons/cn_pl11,PL-11 air-to-air missiles,霹雳-11 空对空导弹
 weapon,weapons/cn_pl11/short,PL-11,霹雳-11
 weapon,weapons/cn_pl12,PL-12 air-to-air missiles,霹雳-12 空对空导弹
+weapon,weapons/cn_pl12_ejection,PL-12 air-to-air missiles,霹雳-12 空对空导弹
 weapon,weapons/cn_pl12/short,PL-12,霹雳-12
+weapon,weapons/cn_pl12_ejection/short,PL-12,霹雳-12
 weapon,weapons/cn_pl12_default,PL-12 air-to-air missiles,霹雳-12 空对空导弹
 weapon,weapons/cn_pl12_default/short,PL-12,霹雳-12
 weapon,weapons/cn_pl15,PL-15 air-to-air missiles,霹雳-15 空对空导弹
@@ -21178,15 +21515,21 @@ weapon,weapons/cn_pl15/short,PL-15,霹雳-15
 weapon,weapons/cn_pl15_default,PL-15 air-to-air missiles,霹雳-15 空对空导弹
 weapon,weapons/cn_pl15_default/short,PL-15,霹雳-15
 weapon,weapons/cn_pl12a,PL-12A air-to-air missiles,霹雳-12A 空对空导弹
+weapon,weapons/cn_pl12a_ejection,PL-12A air-to-air missiles,霹雳-12A 空对空导弹
 weapon,weapons/cn_pl12a/short,PL-12A,霹雳-12A
+weapon,weapons/cn_pl12a_ejection/short,PL-12A,霹雳-12A
 weapon,weapons/cn_pl12a_default,PL-12A air-to-air missiles,霹雳-12A 空对空导弹
+weapon,weapons/cn_pl12a_ejection_default,PL-12A air-to-air missiles,PL-12A air-to-air missiles
 weapon,weapons/cn_pl12a_default/short,PL-12A,霹雳-12A
+weapon,weapons/cn_pl12a_ejection_default/short,PL-12A,PL-12A
 weapon,weapons/jp_aam3,AAM-3 air-to-air missiles,AAM-3 空对空导弹
 weapon,weapons/jp_aam3/short,AAM-3,AAM-3
 weapon,weapons/jp_aam3_default,AAM-3 air-to-air missiles,AAM-3 空对空导弹
 weapon,weapons/jp_aam3_default/short,AAM-3,AAM-3
 weapon,weapons/jp_aam4,AAM-4 air-to-air missiles,AAM-4 空对空导弹
+weapon,weapons/jp_aam4_ejection,AAM-4 air-to-air missiles,AAM-4 air-to-air missiles
 weapon,weapons/jp_aam4/short,AAM-4,AAM-4
+weapon,weapons/jp_aam4_ejection/short,AAM-4,AAM-4
 weapon,weapons/jp_aam4_default,AAM-4 air-to-air missiles,AAM-4 空对空导弹
 weapon,weapons/jp_aam4_default/short,AAM-4,AAM-4
 weapon,weapons/su_pl5e2,PL-5EII air-to-air missiles,霹雳-5EII 空对空导弹
@@ -21299,6 +21642,10 @@ weapon,weapons/ch_kd_88_missile_tv,KD-88 air-to-ground missiles,KD-88 空对地�
 weapon,weapons/ch_kd_88_missile_tv/short,KD-88,KD-88
 weapon,weapons/ch_kd88_datalink_pod,Data Link pod,数据链吊舱
 weapon,weapons/ch_kd88_datalink_pod/short,Data Link pod,数据链吊舱
+weapon,weapons/ch_gb6a_cluster,GB6A cluster missile,GB6A cluster missile
+weapon,weapons/ch_gb6a_cluster/short,GB6A,GB6A
+weapon,weapons/ch_gb6a_penetration,GB6A penetrating warhead missile,GB6A penetrating warhead missile
+weapon,weapons/ch_gb6a_penetration/short,GB6A,GB6A
 weapon,weapons/cn_ba_9,Blue Arrow 9 air-to-ground missiles,蓝箭-9 空对地导弹
 weapon,weapons/cn_ba_9/short,BA-9,蓝箭-9
 weapon,weapons/cn_ba_11,Blue Arrow 11 air-to-ground missiles,蓝箭-11 空对地导弹
@@ -21752,6 +22099,7 @@ weapon,90mm_ofum_ph90,OFUM PH90-F2,OFUM PH 90 F2
 weapon,90mm_oe_90_f1,OE 90 F1,OE 90 F1
 weapon,90mm_occ_90_62,OCC 90-62,OCC 90-62
 weapon,weapons/75mm_XM274_Ares_user_cannon,75 mm ADMAG cannon,75 毫米 ADMAG 火炮
+weapon,weapons/75mm_admag_user_cannon,75 mm ADMAG cannon,75 毫米 ADMAG 坦克炮
 weapon,75mm_xm885,XM885,XM885
 weapon,75mm_xm884,XM884,XM884
 weapon,weapons/105mm_Modele_F2_user_cannon,105 mm CN105 F2 cannon,105 毫米 CN105 F2 坦克炮
@@ -22004,6 +22352,7 @@ weapon,weapons/125mm_2A46_M1_T_80U_user_cannon,125 mm 2A46M-1 cannon,125 毫米 
 weapon,weapons/125mm_2A46_M1_T_80UK_user_cannon,125 mm 2A46M-1 cannon,125 毫米 2A46M-1 坦克炮
 weapon,weapons/125mm_2A46_M1_T_80U_e1_user_cannon,125 mm 2A46M-4 cannon,125 毫米 2A46M-4 坦克炮
 weapon,weapons/125mm_2A46_M1_T_80BVM_user_cannon,125 mm 2A46M-1 cannon,125 毫米 2A46M-1 坦克炮
+weapon,weapons/125mm_2A46_M1_T_80BVMRM_user_cannon,125 mm 2A46M-4 cannon,125 mm 2A46M-4 cannon
 weapon,weapons/125mm_2A46MS_user_cannon,125 mm 2A46MS cannon,125 毫米 2A46MS 坦克炮
 weapon,125mm_3bm42m,3BM42M,3BM42M
 weapon,125mm_3bm42_2,3BM42-2,3BM42-2
@@ -22096,8 +22445,14 @@ weapon,weapons/120mm_45_4_7in_mark12_cp19_mount_naval_user_cannon,"4.7 inch/45 M
 weapon,weapons/120mm_45_qf_mk12_mount_cp17_single_naval_user_cannon,"4.7 inch/45 Mk.XII cannon, CPXVII mounting",120 毫米 4.7 英寸 QF Mk XII 舰炮（CPXVII 炮座）
 weapon,weapons/120mm_40_qf_mk12_mount_ha_single_naval_user_cannon,4.7 inch/40 Mk.XII cannon,120 毫米 4.7 英寸/40 Mk XII 舰炮
 weapon,weapons/120mm_45_qf_mk9_single_naval_user_cannon,4.7 inch/45 Mk.IX cannon,120 毫米 4.7 英寸/45 Mk IX 舰炮
+weapon,weapons/us_533mm_21in_mark14_mod3_torpedo,533 mm Mk.14 mod.3 torpedo,533 毫米 Mk.14 mod.3 鱼雷
+weapon,weapons/us_533mm_21in_mark14_mod3_torpedo/short,Mk.14 mod.3,Mk.14 mod.3
 weapon,weapons/us_533mm_21in_mark16_torpedo,533 mm Mk.16 torpedo,533 毫米 Mk 16 鱼雷
 weapon,weapons/us_533mm_21in_mark16_torpedo/short,Mk.16,Mk 16
+weapon,weapons/us_533mm_21in_mark16_mod1_torpedo,533 mm Mk.16 Mod.1 torpedo,533 毫米 Mk.16 Mod.1 鱼雷
+weapon,weapons/us_533mm_21in_mark16_mod1_torpedo/short,Mk.16 Mod.1,Mk.16 Mod.1
+weapon,weapons/us_483mm_19in_mk32_torpedo,483 mm Mk.32 torpedo,483 毫米 Mk 32 鱼雷
+weapon,weapons/us_483mm_19in_mk32_torpedo/short,Mk.32,Mk 32
 weapon,76mm_naval_he,76 mm HE,榴弹
 weapon,40mm_HF_MKII_TL,40 mm HE-T,HE-T
 weapon,40mm_M81_AP,40 mm AP-T,AP-T
@@ -23080,6 +23435,8 @@ weapon,weapons/ussr_mine_mirab,MIRAB magnetic ground mine,MIRAB 磁性沉底水�
 weapon,weapons/ussr_mine_mirab/short,MIRAB,MIRAB
 weapon,weapons/us_mine_mk13_mod0,1000 lbs Type A Mark I aircraft laid magnetic mine,"1,000 磅 A 型 Mk I 空投磁性水雷"
 weapon,weapons/us_mine_mk13_mod0/short,Mk 13 Mod 0,Mk 13 Mod 0
+weapon,weapons/us_mine_mk10_mod3,Mark 10 magnetic mine,Mark 10 磁性水雷
+weapon,weapons/us_mine_mk10_mod3/short,Mk 10 Mod 3,Mk 10 Mod 3
 weapon,weapons/uk_mine_type_a_mk1,1500 lbs Type A Mark I aircraft laid magnetic mine,"1,500 磅 A 型 Mk I 空投磁性水雷"
 weapon,weapons/uk_mine_type_a_mk1/short,Type A Mk I,A 式 Mk I
 weapon,weapons/uk_mine_type_m_mk1,1123/1323 lbs Type M Mark I moored contact mine,1123/1323 磅 M 型 Mk I 触发系留水雷
@@ -23135,6 +23492,8 @@ weapon,127mm_54_vt_hc_mk68,5 inch Mark 68 HC-VT,Mark 68 HC-VT
 weapon,weapons/130mm_70_hpj45_naval_user_cannon,130 mm/70 H/PJ-45 cannon,130 毫米/70 H/PJ-45 舰炮
 weapon,130mm_cn_he_vt,130 mm HE-VT,HE-VT
 weapon,weapons/30mm_hpj11_naval_user_cannon,30 mm H/PJ-11 (Type 1130),30 毫米 H/PJ-11 (1130 型) 防空炮
+weapon,weapons/30mm_77_type730_naval_user_cannon,30 mm H/PJ-12 (Type 730),30 mm H/PJ-12 (Type 730)
+weapon,weapons/30mm_77_type730_naval_user_cannon/short,30 mm Type 730,30 mm Type 730
 weapon,weapons/20mm_m61_phalanx_block1b_naval_user_cannon,20 mm Mk.15 Phalanx Block 1B,20 毫米 Mk.15 密集阵 Block 1B
 weapon,weapons/20mm_m61_phalanx_block1b_naval_user_cannon/short,20 mm Phalanx,20 毫米 密集阵
 weapon,weapons/283mm_45_skl_45_naval_user_cannon,283 mm/45 SK L/45 cannon,283 毫米 SK L/45 舰炮
@@ -23303,6 +23662,14 @@ weapon,weapons/su_kh_59mk,Kh-59MK missiles,Kh-59MK 空对地导弹
 weapon,weapons/su_kh_59mk/short,Kh-59MK,Kh-59MK
 weapon,weapons/su_kh_59mke,Kh-59MKE missiles,Kh-59MKE 空对地导弹
 weapon,weapons/su_kh_59mke/short,Kh-59MKE,Kh-59MKE
+weapon,weapons/su_kh_69,Kh-69 penetrating warhead missile,Kh-69 penetrating warhead missile
+weapon,weapons/su_kh_69/short,Kh-69,Kh-69
+weapon,weapons/su_kh_69_cluster,Kh-69 cluster missile,Kh-69 cluster missile
+weapon,weapons/su_kh_69_cluster/short,Kh-69 cluster,Kh-69 cluster
+weapon,weapons/su_kh_59mk2,Kh-59MK2 penetrating warhead missile,Kh-59MK2 penetrating warhead missile
+weapon,weapons/su_kh_59mk2/short,Kh-59MK2,Kh-59MK2
+weapon,weapons/su_kh_59mk2_cluster,Kh-59MK2 cluster missile,Kh-59MK2 cluster missile
+weapon,weapons/su_kh_59mk2_cluster/short,Kh-59MK2 cluster,Kh-59MK2 cluster
 weapon,weapons/su_kh_38ml,Kh-38ML missiles,Kh-38ML 空对地导弹
 weapon,weapons/su_kh_38ml/short,Kh-38ML,Kh-38ML
 weapon,weapons/su_kh_38mt,Kh-38MT missiles,Kh-38MT 空对地导弹
@@ -23733,6 +24100,7 @@ weapon,200mm_type3_apc,200 mm Type 3 APC,三式穿甲弹
 weapon,20mm_36M_pancelgranat,20 mm 36M páncélgránát,36M 穿甲弹
 weapon,weapons/20mm_Solothurn_QF_36M_user_cannon,20 mm Solothurn QF.36M cannon,20 毫米 苏罗通 QF 36M 反坦克步枪
 weapon,weapons/ato_200_flamethrower,Flamethrower,火焰喷射器
+weapon,weapons/tpo_50_flamethrower,TPO-50 Flamethrower,TPO-50 火焰喷射器
 weapon,weapons/ato_41_flamethrower,ATO-41 Flamethrower,ATO-41 火焰喷射器
 weapon,weapons/100mm_D10T2S_TO_55_user_cannon,100 mm D-10T2S cannon,100 毫米 D-10T2S 坦克炮
 weapon,weapons/122mm_2A31_user_cannon,122 mm 2A31 cannon,122 毫米 2A31 榴弹炮
@@ -23856,9 +24224,20 @@ weapon,us_mim_23a,MIM-23A,MIM-23A
 weapon,us_mim_23b,MIM-23B,MIM-23B
 weapon,650mm_9m79,9M79,9M79
 weapon,920mm_9m723,9M723,9M723
+weapon,420mm_3m24,3M24,3M24
+weapon,760mm_4k40,4K40,4K40
+weapon,880mm_8k14,8K14,8K14
 weapon,500mm_9m729,9M729,9M729
 weapon,557mm_mgm_52,MGM-52,MGM-52
 weapon,610mm_mgm_140,MGM-140,MGM-140
+weapon,weapons/343mm_rgm_84d,RGM-84D anti-ship missile,RGM-84D 反舰导弹
+weapon,weapons/343mm_rgm_84d/short,RGM-84D,RGM-84D
+weapon,weapons/343mm_rgm_84d_rocket_launcher,RGM-84D anti-ship missile,RGM-84D 反舰导弹
+weapon,weapons/343mm_rgm_84d_rocket_launcher/short,RGM-84D,RGM-84D
+weapon,weapons/420mm_3k60_bal_rocket_launcher,3M24 anti-ship missile,3M24 反舰导弹
+weapon,weapons/420mm_3k60_bal_rocket_launcher/short,3M24,3M24
+weapon,weapons/760mm_4k40_rubezh_rocket_launcher,4K40 anti-ship missile,4K40 反舰导弹
+weapon,weapons/760mm_4k40_rubezh_rocket_launcher/short,4K40,4K40
 weapon,weapons/30mm_pgz_625_user_cannon,30 mm PGZ-625 cannon,30 毫米 PGZ-625 机炮
 weapon,weapons/cz_ofab_100mb,100 kg OFAB-100MB bomb,100 千克 OFAB-100MB 炸弹
 weapon,weapons/cz_ofab_100mb/short,OFAB-100MB,OFAB-100MB
@@ -24886,21 +25265,27 @@ mod,modification/mig_27_x29t/desc,Allows the installation of Kh-29T guided missi
 mod,modification/mig_27_x29t,Kh-29T,Kh-29T
 mod,modification/tv_atgm/desc,Allows the installation of TV guided missiles: {unlockWeapons},可携带电视制导导弹：{unlockWeapons}
 mod,modification/tv_atgm,TV AGM,电视制导武器
+mod,modification/gps_atgm/desc,Allows the installation of GPS guided missiles: {unlockWeapons},Allows the installation of GPS guided missiles: {unlockWeapons}
+mod,modification/gps_atgm,GPS AGM,GPS AGM
+mod,modification/ir_atgm/desc,Allows the installation of IR guided missiles: {unlockWeapons},Allows the installation of IR guided missiles: {unlockWeapons}
+mod,modification/ir_atgm,IR AGM,IR AGM
 mod,modification/su_kh_59/desc,Allows the installation of Kh-59 guided missiles.,可携带 Kh-59 空对地导弹。
 mod,modification/su_kh_59,Kh-59,Kh-59
 mod,modification/is_delilah/desc,Allows the installation of Delilah guided missiles.,可携带 黛利拉 巡航导弹。
 mod,modification/is_delilah,Delilah,黛利拉
 mod,modification/is_delilah_ir/desc,Allows the installation of Delilah (IR) guided missiles.,可携带 黛利拉 (红外) 巡航导弹。
-mod,modification/is_delilah_ir,Delilah,黛利拉 (红外)
+mod,modification/is_delilah_ir,Delilah IR,黛利拉 (红外)
 mod,modification/ch_kd_88/desc,Allows the installation of KD-88 TV guided missile.,可携带 KD-88 电视制导空对地导弹。
 mod,modification/ch_kd_88,KD-88 TV,KD-88
 mod,modification/ch_kd_88a/desc,Allows the installation of KD-88 IR guided missile.,可携带 KD-88A 红外制导空对地导弹。
 mod,modification/ch_kd_88a,KD-88 IR,KD-88A
+mod,modification/ch_gb6a/desc,Allows the installation of GB6A missile: {unlockWeapons},Allows the installation of GB6A missile: {unlockWeapons}
+mod,modification/ch_gb6a,GB6A,GB6A
 mod,modification/su_fab_500_kab_500s/desc,Allows the installation of FAB-500 bombs or KAB-500S guided bombs.,可携带 FAB-500 炸弹和 KAB-500S 制导炸弹。
 mod,modification/su_fab_500_kab_500s,FAB-500/KAB-500S,FAB-500/KAB-500S
 mod,modification/su_kab_500s/desc,Allows the installation of KAB-500S guided bombs.,可携带 KAB-500S 制导炸弹。
 mod,modification/su_kab_500s,KAB-500S,KAB-500S
-mod,modification/su_kab_gps/desc,Allows the installation of guided bombs: {unlockWeapons},可携带制导炸弹：{unlockWeapons}
+mod,modification/su_kab_gps/desc,Allows the installation of guided GPS bombs: {unlockWeapons},可携带制导炸弹：{unlockWeapons}
 mod,modification/su_kab_gps,KAB-S,KAB-S
 mod,modification/su_fab_500_upab_500b/desc,Allows the installation of FAB-500 bombs or UPAB-500B guided bombs.,可携带 FAB-500 炸弹或 UPAB-500B 制导炸弹。
 mod,modification/su_fab_500_upab_500b,FAB-500/UPAB-500B,FAB-500/UPAB-500B
@@ -25074,6 +25459,8 @@ mod,modification/us_gbu_53/desc,Allows the installation of GBU-53 guided bombs.,
 mod,modification/us_gbu_53,GBU-53,GBU-53
 mod,modification/us_agm154_jsow/desc,Allows the installation of AGM-154 JSOW guided bombs.,可携带 AGM-154 联合防区外武器。
 mod,modification/us_agm154_jsow,AGM-154,AGM-154
+mod,modification/us_agm154c1_jsow/desc,Allows the installation of AGM-154C1 JSOW guided bombs.,Allows the installation of AGM-154C1 JSOW guided bombs.
+mod,modification/us_agm154c1_jsow,AGM-154C1,AGM-154C1
 mod,modification/us_mk82_gbu39/desc,Allows the installation of 500 lb bombs and GBU-39 guided bombs.,可携带 500 磅炸弹与 GBU-39 制导炸弹。
 mod,modification/us_mk82_gbu39,Mk82/GBU-39,Mk82/GBU-39
 mod,modification/us_mk82_gbu38_gbu39/desc,"Allows the installation of 500 lb bombs, as well as GBU-38/62 JDAM and GBU-39 guided bombs.",可携带 500 磅炸弹、GBU-38/62 联合直接攻击弹药与 GBU-39 制导炸弹。
@@ -25145,6 +25532,7 @@ mod,modification/150_octan_fuel/desc,Allows usage of 150 octane fuel. Engine per
 mod,modification/100_octan_spitfire,100 octane fuel,100 号航空燃油
 mod,modification/100_octan_spitfire/desc,Allows usage of 100 octane fuel. Engine performance will be improved,使用 100 号航空燃油，从而提升发动机的性能。
 mod,modification/mass_change,%s to empty mass,%s 空重
+mod,modification/rcs_change,%s to RCS,雷达截面积 %s
 mod,modification/oswalds_change,%s to wing spanwise lift efficiency coefficient,%s 翼展效率因数
 mod,modification/cdMinFusel_change,%s to fuselage drag coefficient,%s 机身阻力系数
 mod,modification/cdMinTail_change,%s to zero lift stabilizer drag coefficient,%s 安定面零升力阻力系数
@@ -25862,7 +26250,7 @@ mod,sensors/jp_type_03_search,Type 03 TA,03 式搜索雷达
 mod,sensors/sw_giraffe_1x,Giraffe 1X,长颈鹿 1X
 mod,sensors/sw_giraffe_amb,Giraffe AMB,长颈鹿 AMB
 mod,sensors/il_spyder_search,exMHR,exMHR
-mod,sensors/fr_arabel,Thales Arabel,泰雷兹 ARABEL
+mod,sensors/fr_arabel,Arabel,ARABEL
 mod,sensors/su_9s18m3,9S18M3,9S18M3
 mod,sensors/su_viking,Viking,维京
 mod,sensors/cn_pgz_625_search,PGZ-625 TA,搜索雷达
@@ -25890,6 +26278,7 @@ mod,sensors/su_spo-2,SPO-2,SPO-2
 mod,sensors/su_spo-150-28m,L-150-28M,L-150-28M
 mod,sensors/su_spo-150-30sm,L-150-30SM,L-150-30SM
 mod,sensors/su_spo-150-30m,L-150-30M,L-150-30M
+mod,sensors/su_spo-150-35,L-150-35,L-150-35
 mod,sensors/su_srd-1,SRD-1,SRD-1
 mod,sensors/su_srd-5,SRD-5,SRD-5
 mod,sensors/cn_rw_30,RW-30,RW-30
@@ -25905,12 +26294,15 @@ mod,sensors/su_sapphire_25,Sapphire-25/TP-26Sh1,蓝宝石-25/TP-26Sh1
 mod,sensors/su_n_019,N019/OEPS-29,N019/OEPS-29
 mod,sensors/su_n_019me,N019ME,N019ME
 mod,sensors/su_n_035e,N035E,N035E
+mod,sensors/su_n_035e_ols_35,N035E,N035E
 mod,sensors/su_n_010,N010 Zhuk,N010 甲虫
 mod,sensors/su_n_010m,N010M Zhuk-M,N010M 甲虫-M
 mod,sensors/su_n_010m_ols_ue,N010M Zhuk-M,N010M 甲虫-M
+mod,sensors/su_n_010me_ols_ue,N010ME Zhuk-ME,N010ME Zhuk-ME
 mod,sensors/su_n_010a,N010AE Zhuk-AE,N010AE 甲虫-AE
 mod,sensors/su_mig_35_lws,SOLO,SOLO
 mod,sensors/su_mig_35_mlws,SOAR,SOAR
+mod,sensors/su_mig_29_m_2_mlws,SOAR,SOAR
 mod,sensors/su_n_001ve,N001VE,N001VE
 mod,sensors/su_n_001vep,N001VEP,N001VEP
 mod,sensors/su_n_001k,N001K,N001K
@@ -25977,15 +26369,15 @@ mod,sensors/uk_ari_23333,ARI 23333/1,ARI 23333/1
 mod,sensors/uk_ari_18228,ARI 18228,ARI 18228
 mod,sensors/uk_ari_23284,ARI 23284,ARI 23284
 mod,sensors/uk_ari_23264_1,ARI 23264/1,ARI 23264/1
-mod,sensors/uk_marconi_ai_mk24w,GEC-Marconi Avionics AI.Mk 24 Foxhunter Type W,GEC-马可尼航空电子 AI.Mk 24 猎狐者 W 型
-mod,sensors/uk_marconi_ai_mk24z,GEC-Marconi Avionics AI.Mk 24 Foxhunter Type Z,GEC-马可尼航空电子 AI.Mk 24 猎狐者 Z 型
-mod,sensors/uk_marconi_ai_mk24_stage_2g,GEC-Marconi Avionics AI.24 Foxhunter Stage 2G,GEC-马可尼航空电子 AI. 24 猎狐者 2G 型
-mod,sensors/uk_marconi_ai_mk24_stage_3g,GEC-Marconi Avionics AI.24 Foxhunter Stage 3G,GEC-马可尼航空电子 AI.24 猎狐者 3G 型
-mod,sensors/uk_ferranti_blue_fox,Ferranti Blue Fox,费兰蒂 蓝狐
+mod,sensors/uk_marconi_ai_mk24w,AI.Mk 24 Foxhunter Type W,AI.Mk 24 猎狐者 W 型
+mod,sensors/uk_marconi_ai_mk24z,AI.Mk 24 Foxhunter Type Z,AI.Mk 24 猎狐者 Z 型
+mod,sensors/uk_marconi_ai_mk24_stage_2g,AI.24 Foxhunter Stage 2G,AI.24 猎狐者 2G 标准
+mod,sensors/uk_marconi_ai_mk24_stage_3g,AI.24 Foxhunter Stage 3G,AI.24 猎狐者 3G 标准
+mod,sensors/uk_ferranti_blue_fox,Blue Fox,蓝狐
 mod,sensors/uk_captor_ecrs_1_pirate,CAPTOR ECRS Mk.1,捕手 ECRS Mk.1
 mod,sensors/uk_captor_ecrs_2_pirate,CAPTOR ECRS Mk.2,捕手 ECRS Mk.2
-mod,sensors/fr_thales_rdy,Thales RDY,泰雷兹 RDY
-mod,sensors/fr_thomson-csf_rdm,Thomson-CSF RDM,汤姆孙-CSF RDM
+mod,sensors/fr_thales_rdy,RDY,RDY
+mod,sensors/fr_thomson-csf_rdm,RDM,RDM
 mod,sensors/il_elisra_sps_200,SPS-200,SPS-200
 mod,sensors/il_elisra_sps_3000,SPS-3000,SPS-3000
 mod,sensors/it_ralm-101,RALM-101,RALM-101
@@ -26005,7 +26397,7 @@ mod,sensors/jp_awg_11,J/AWG-11,J/AWG-11
 mod,sensors/jp_awg_12,J/AWG-12,J/AWG-12
 mod,sensors/su_gneys_5s,GNEYS-5S,片麻岩-5S
 mod,sensors/de_roland_sr,SAG MPDR-16,SAG MPDR-16
-mod,sensors/de_roland_fr,Thomson-CSF Domino 30,汤姆孙-CSF 多米诺 30
+mod,sensors/de_roland_fr,Domino 30,Domino 30
 mod,sensors/uk_rapier_sr,Rapier TA,轻剑 TA
 mod,sensors/uk_rapier_fr,Rapier TT,轻剑 TT
 mod,sensors/de_gepard_sr,SAG MPDR-12,SAG MPDR-12
@@ -26016,7 +26408,7 @@ mod,sensors/tv_tracker_tgp_mercury,Mercury low-light TV pod,水星 微光电视�
 mod,sensors/tv_tracker_tgp_platan,Platan low-light TV pod,悬铃木微光电视吊舱
 mod,sensors/ir_tracker,Auto tracker,自动跟踪
 mod,sensors/ir_tracker_tgp,Auto tracker,自动跟踪
-mod,sensors/sw_triad_search,Thomson CSF Harfang TRS 2620 H,汤姆孙-CSF 雪鸮 TRS 2620 H
+mod,sensors/sw_triad_search,TRS 2620 H,TRS 2620 H
 mod,sensors/cn_helicopter_z_lws,LWS,激光告警系统
 mod,sensors/cn_helicopter_z_rwr,RWR,雷达告警接收器
 mod,sensors/cn_helicopter_z_late_rwr,RWR,雷达告警接收器
@@ -26024,6 +26416,21 @@ mod,sensors/cn_helicopter_z_mlws,MLWS,导弹发射告警系统
 mod,sensors/sw_app_f9_5,APP F9/5,APP F9/5
 mod,sensors/su_n_019e,N019E/OEPS-29E,N019E/OEPS-29E
 mod,sensors/cn_type_1473,Type 1473,1473 型
+mod,sensors/fr_thales_rdy_2,RDY-2,RDY-2
+mod,sensors/fr_thales_rbe2,RBE2 AESA,RBE2 AESA
+mod,sensors/fr_spectra_rwr,SPECTRA DAR,SPECTRA DAR
+mod,sensors/fr_spectra_lws,SPECTRA DAL,SPECTRA DAL
+mod,sensors/fr_spectra_mlws,SPECTRA DDM-NG,SPECTRA DDM-NG
+mod,sensors/fr_thomson-csf_rdi,RDI,RDI
+mod,sensors/uk_ferranti_blue_vixen,Blue Vixen,蓝雌狐
+mod,sensors/uk_marconi_s_400,S-400,S-400
+mod,sensors/uk_marconi_type_226,Type 226,226 型
+mod,sensors/il_el_m_2001b,EL/M-2001B,EL/M-2001B
+mod,sensors/il_el_m_2032,EL/M-2032,EL/M-2032
+mod,sensors/il_el_m_2052,EL/M-2052,EL/M-2052
+mod,sensors/uk_esd_ra_20_s_search,RA-20 S,RA-20 S
+mod,sensors/de_polux_track,Pollux,Pollux
+mod,sensors/de_trs_3000_search,TRS 3030 Triton,TRS 3030 特里同
 mod,plane_engine_type,Type,类型
 mod,plane_engine_type/inline,Inline,直列
 mod,plane_engine_type/radial,Radial,星型
@@ -26042,7 +26449,13 @@ mod,measureUnits/kgf,kgf,千克力
 mod,engine_model/jumo004d,Jumo 004D,Jumo 004D
 mod,engine_model/14m4/5,14M 4/5,14M 4/5
 mod,engine_model/hl230p30,HL230 P30,HL230 P30
-mod,engine_model/mitsubishi_10zf_22wt,Mitsubishi 10ZF 22WT,三菱 10ZF 22WT
+mod,engine_model/10zf_22wt,10ZF 22WT,10ZF 22WT
+mod,engine_model/meteor_mk_1,Meteor 1,流星 1
+mod,engine_model/meteor_mk_3,Meteor 3,流星 3
+mod,engine_model/meteor_mk_4,Meteor 4,流星 4
+mod,engine_model/meteor_mk_4a,Meteor 4A,流星 4A
+mod,engine_model/meteor_mk_4b,Meteor 4B,流星 4B
+mod,engine_model/meteor_mk_5,Meteor V,流星 V
 mod,engine_configuration/v12,V12,V12
 mod,engine_type/petrol,Petrol,汽油
 mod,engine_type/diesel,Diesel,柴油
@@ -26190,6 +26603,7 @@ mod,engine_model/gtd_1000tf,GTD-1000TF,GTD-1000TF
 mod,engine_model/isbe_285,ISBe 285,ISBe 285
 mod,engine_model/8v92ta,8V92TA,8V92TA
 mod,engine_model/gtd_1250,GTD-1250,GTD-1250
+mod,engine_model/gtd_1400,GTD-1250 Uprated,GTD-1250 Uprated
 mod,engine_model/6td1,6TD-1,6TD-1
 mod,engine_model/6td2,6TD-2,6TD-2
 mod,engine_model/udt_23t,UTD-23,UTD-23
@@ -26392,6 +26806,7 @@ mod,engine_model/r-1820-69,R-1820-69,R-1820-69
 mod,engine_model/r2800-27,R-2800-27,R-2800-27
 mod,engine_model/condor_900e,Condor 900E,秃鹰 900E
 mod,engine_model/kestrel,Kestrel,茶隼
+mod,engine_model/merlin-2,Merlin-II,灰背隼-II
 mod,engine_model/merlin-3,Merlin-III,灰背隼-III
 mod,engine_model/merlin_30,Merlin-30,灰背隼-30
 mod,engine_model/merlin-20,Merlin-XX,灰背隼-XX
@@ -26609,8 +27024,8 @@ mod,modification/ship_venting,Ventilation,通风系统
 mod,modification/ship_venting/desc,Improved ventilation of compartments decreases the crew loss in case of fire.,改进船舱的通风系统，从而降低起火时的乘员伤亡率。
 mod,modification/ship_ammo_wetting,Ammo Wetting,湿式弹药储备
 mod,modification/ship_ammo_wetting/desc,Ammo wetting system decreases the fire damage to ammunition.,使用湿式储备系统储存弹药，从而降低起火时的弹药损伤。
-mod,modification/ship_main_degaussing,Degaussing Coils,Degaussing Coils
-mod,modification/ship_main_degaussing/desc,Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.,Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.
+mod,modification/ship_main_degaussing,Degaussing Coils,舰艇消磁
+mod,modification/ship_main_degaussing/desc,Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.,使用消磁线圈产生与船体磁场体量相近、方向相反的磁场，以抵消船体自身磁场。能够降低船体触发鱼雷磁性引信的距离。
 mod,modification/ship_rocket_launcher,Rocket Launcher,火箭弹(导弹)发射器
 mod,modification/ship_mines,Mines,水雷
 mod,modification/ship_mines/desc,An ability to carry and set naval mines,可携带并布设水雷。
@@ -26740,6 +27155,7 @@ mod,engine_model/l60_mk_4b,L60 Mk 4b,L60 Mk 4b
 mod,engine_model/l60_mk_7,L60 Mk 7,L60 Mk 7
 mod,engine_model/l60_mk_13a,L60 Mk 13a,L60 Mk 13a
 mod,engine_model/sa_12200_vd,SA 12200 VD,SA 12200 VD
+mod,engine_model/spa_18_vt,18 VT,18 VT
 mod,engine_model/cv12_6a,CV12-6A,CV12-6A
 mod,engine_model/cv12_9a,CV12-9A,CV12-9A
 mod,engine_model/di_16,DC16,DC16
@@ -26766,6 +27182,10 @@ mod,transmission_model/enc_200,ENC 200,ENC 200
 mod,transmission_model/bv_5_sd_200_d,BV 5 SD,BV 5 SD
 mod,transmission_model/xtg_411,XTG 411,XTG 411
 mod,transmission_model/mt_75t,MT-75T,MT-75T
+mod,transmission_model/type_41,Type H41,H41 型
+mod,transmission_model/type_z_51r,Type Z.51R,Z.51R 型
+mod,transmission_model/type_h_51d,Type H51D,H51D 型
+mod,transmission_model/type_z_5,Type Z5,Z5 型
 mod,transmission_model/3200_sp,3200 SP,3200 SP
 mod,transmission_model/4800_sp,4800 SP,4800 SP
 mod,transmission_model/friedrichshafen_lsg_2000,Friedrichshafen LSG 2000,腓特烈港 LSG 2000
@@ -27016,6 +27436,8 @@ mod,modification/swe_rb71/desc,Allows the installation of RB71 air-to-air missil
 mod,modification/swe_rb71,RB71,Rb 71
 mod,modification/swd_rb99/desc,Allows the installation of RB 99 air-to-air missiles.,可携带 Rb 99 空对空导弹。
 mod,modification/swd_rb99,RB 99,Rb 99
+mod,modification/swd_rb98/desc,Allows the installation of RB 98 air-to-air missiles.,可携带 RB 98 空对空导弹。
+mod,modification/swd_rb98,RB 98,RB 98
 mod,modification/sws_flz_lwf_ll_64/desc,Allows the installation of Flz Lwf LL 64/79 FALCO air-to-air missiles.,可携带 Flz Lwf LL 64/79 FALCO 空对空导弹。
 mod,modification/sws_flz_lwf_ll_64,Flz Lwf LL 64/79,Flz Lwf LL 64/79
 mod,modification/us_aim_7d/desc,Allows the installation of AIM-7D air-to-air missiles.,可携带 AIM-7D 空对空导弹。
@@ -27058,6 +27480,18 @@ mod,modification/ir_fakour_90/desc,Allows the installation of Fakour-90 air-to-a
 mod,modification/ir_fakour_90,Fakour-90,思想-90
 mod,modification/ir_yasser/desc,Allows the installation of Yasser guided missiles.,可携带 亚希尔 火箭弹。
 mod,modification/ir_yasser,Yasser,亚希尔
+mod,modification/ir_yasin,Yasin,亚辛
+mod,modification/ir_yasin/desc,Allows the installation of Yasin guided bombs.,可携带 亚辛 制导炸弹。
+mod,modification/ir_qadr,Qadr,盖得尔
+mod,modification/ir_qadr/desc,Allows the installation of Qadr guided bombs.,可携带 盖得尔 制导炸弹。
+mod,modification/ir_bina,Bina,洞察者
+mod,modification/ir_bina/desc,Allows the installation of Bina guided missiles.,可携带 洞察者 导弹。
+mod,modification/ir_fadak_1,Fadak-1,法达克-1
+mod,modification/ir_fadak_1/desc,Allows the installation of unguided Fadak-1 rockets.,可携带 法达克-1 火箭弹。
+mod,modification/ir_shafagh,Shafagh,沙法赫
+mod,modification/ir_shafagh/desc,Allows the installation of unguided Shafagh rockets.,可携带 沙法赫 火箭弹。
+mod,modification/oghab_11,Oghab-11,鹰-11
+mod,modification/oghab_11/desc,Allows the installation of the Oghab-11 targeting pod.,可携带 鹰-11 光学瞄准吊舱。
 mod,modification/uk_skyflash/desc,Allows the installation of Skyflash air-to-air missiles.,可携带 天闪 空对空导弹。
 mod,modification/uk_skyflash,Skyflash,天闪
 mod,modification/uk_skyflash_temp/desc,Allows the installation of Skyflash SuperTEMP air-to-air missiles.,可携带 天闪 超级 TEMP (狂风适配改装型) 空对空导弹。
@@ -27081,21 +27515,29 @@ mod,modification/us_aim_9h,AIM-9H,AIM-9H
 mod,modification/us_aim_9l/desc,Allows the installation of AIM-9L air-to-air missiles.,可携带 AIM-9L 空对空导弹。
 mod,modification/us_aim_9l,AIM-9L,AIM-9L
 mod,modification/us_aim_9l_i/desc,Allows the installation of AIM-9L/I air-to-air missiles.,可携带 AIM-9L/I 空对空导弹。
-mod,modification/us_aim_9l_i,AIM-9L/I-1,AIM-9L/I-1
+mod,modification/us_aim_9l_i,AIM-9L/I,AIM-9L/I-1
 mod,modification/us_aim_9l_i_1/desc,Allows the installation of AIM-9L/I-1 air-to-air missiles.,可携带 AIM-9L/I-1 空对空导弹。
 mod,modification/us_aim_9l_i_1,AIM-9L/I-1,AIM-9L/I-1
 mod,modification/us_aim_9m/desc,Allows the installation of AIM-9M air-to-air missiles.,可携带 AIM-9M 空对空导弹。
 mod,modification/us_aim_9m,AIM-9M,AIM-9M
-mod,modification/us_aim_9n/desc,Allows the installation of AIM-9N air-to-air missiles.,可携带 AIM-9N 空对空导弹。
-mod,modification/us_aim_9n,AIM-9N,AIM-9N
+mod,modification/us_aim_9x_block_2/desc,Allows the installation of AIM-9X Block II air-to-air missiles.,可携带 AIM-9X Block II 空对空导弹。
+mod,modification/us_aim_9x_block_2,AIM-9X-2,AIM-9X-2
 mod,modification/swd_rb74/desc,Allows the installation of RB 74 air-to-air missiles.,可携带 Rb 74 空对空导弹。
 mod,modification/swd_rb74,RB 74,Rb 74
 mod,modification/swd_rb74m/desc,Allows the installation of RB 74(M) air-to-air missiles.,可携带 Rb 74(M) 空对空导弹。
 mod,modification/swd_rb74m,RB 74(M),RB 74(M)
+mod,modification/us_aim_9e/desc,Allows the installation of AIM-9E air-to-air missiles.,可携带 AIM-9E 空对空导弹。
+mod,modification/us_aim_9e,AIM-9E,AIM-9E
+mod,modification/us_aim_9j/desc,Allows the installation of AIM-9J air-to-air missiles.,可携带 AIM-9J 空对空导弹。
+mod,modification/us_aim_9j,AIM-9J,AIM-9J
+mod,modification/us_aim_9n/desc,Allows the installation of AIM-9N air-to-air missiles.,可携带 AIM-9N 空对空导弹。
+mod,modification/us_aim_9n,AIM-9N,AIM-9N
 mod,modification/us_aim_9p/desc,Allows the installation of AIM-9P air-to-air missiles.,可携带 AIM-9P 空对空导弹。
 mod,modification/us_aim_9p,AIM-9P,AIM-9P
 mod,modification/us_aim_9p4/desc,Allows the installation of AIM-9P-4 air-to-air missiles.,可携带 AIM-9P-4 空对空导弹。
 mod,modification/us_aim_9p4,AIM-9P-4,AIM-9P-4
+mod,modification/us_aim_9p5/desc,Allows the installation of AIM-9P-5 air-to-air missiles.,可携带 AIM-9P-5 空对空导弹。
+mod,modification/us_aim_9p5,AIM-9P-5,AIM-9P-5
 mod,modification/f5_us_aim_9b/desc,Allows the installation of AIM-9B air-to-air missiles and Flares/Chaff.,可携带 AIM-9B 空对空导弹并使用干扰物。
 mod,modification/f5_us_aim_9b,AIM-9B Flares/Chaff,AIM-9B/干扰物
 mod,modification/f5_us_aim_9e/desc,Allows the installation of AIM-9E air-to-air missiles and Flares/Chaff.,可携带 AIM-9E 空对空导弹并使干扰物。
@@ -27116,10 +27558,24 @@ mod,modification/fr_matra_r_550_magic_2/desc,Allows the installation of Matra R5
 mod,modification/fr_matra_r_550_magic_2,Matra R550 Magic 2,马特拉 R.550 魔术 2
 mod,modification/fr_mica_em/desc,Allows the installation of MICA-EM air-to-air missiles.,可携带 MICA-EM 空对空导弹。
 mod,modification/fr_mica_em,MICA-EM,MICA-EM
+mod,modification/fr_mica_ir/desc,Allows the installation of MICA-IR air-to-air missiles.,可携带 MICA-IR 空对空导弹。
+mod,modification/fr_mica_ir,MICA-IR,MICA-IR
+mod,modification/su_r_74m/desc,Allows the installation of R-74M air-to-air missiles.,可携带 R-74M 空对空导弹。
+mod,modification/su_r_74m,R-74M,R-74M
+mod,modification/su_r_74m2/desc,Allows the installation of R-74M2 air-to-air missiles.,可携带 R-74M2 空对空导弹。
+mod,modification/su_r_74m2,R-74M2,R-74M2
+mod,modification/su_rvv_md/desc,Allows the installation of RVV-MD air-to-air missiles.,可携带 RVV-MD 空对空导弹。
+mod,modification/su_rvv_md,RVV-MD,RVV-MD
+mod,modification/su_rvv_md2/desc,Allows the installation of RVV-MD2 air-to-air missiles.,Allows the installation of RVV-MD2 air-to-air missiles.
+mod,modification/su_rvv_md2,RVV-MD2,RVV-MD2
+mod,modification/de_aim2000/desc,Allows the installation of AIM-2000 IRIS-T air-to-air missiles.,可携带 AIM-2000 IRIS-T 空对空导弹。
+mod,modification/de_aim2000,IRIS-T,AIM-2000
 mod,modification/uk_fireflash/desc,Allows the installation of Fireflash air-to-air missiles.,可携带 火闪 空对空导弹。
 mod,modification/uk_fireflash,Fireflash,火闪
 mod,modification/uk_aim_sraam/desc,Allows the installation of SRAAM air-to-air missiles.,可携带 SRAAM 空对空导弹。
 mod,modification/uk_aim_sraam,SRAAM,SRAAM
+mod,modification/uk_aim132/desc,Allows the installation of AIM-132 ASRAAM air-to-air missiles.,可携带 AIM-132 空对空导弹。
+mod,modification/uk_aim132,ASRAAM,AIM-132
 mod,modification/ah_1_AIM_9_LTC/desc,Allows the installation of AIM-9 air-to-air missiles and MAW.,可携带 AIM-9 空对空导弹并使用导弹逼近告警系统。
 mod,modification/ah_1_AIM_9_LTC,AIM-9/MAW,AIM-9/导弹逼近告警
 mod,modification/ah_mk1_starstreak/desc,Allows the installation of Starstreak air-to-air missiles.,可携带 星痕 空对空导弹。
@@ -27128,10 +27584,6 @@ mod,modification/stinger_heli_false_thermal_targets/desc,Allows the installation
 mod,modification/stinger_heli_false_thermal_targets,AIM-92/ICM,AIM-92/红外对抗
 mod,modification/AMASE_heli_false_thermal_targets/desc,Allows the installation of MAV and additional ICM blocks.,可携带导弹逼近告警系统，以及额外的红外对抗模块。
 mod,modification/AMASE_heli_false_thermal_targets,AMASE,AMASE
-mod,modification/us_aim_9e/desc,Allows the installation of AIM-9E air-to-air missiles.,可携带 AIM-9E 空对空导弹。
-mod,modification/us_aim_9e,AIM-9E,AIM-9E
-mod,modification/us_aim_9j/desc,Allows the installation of AIM-9J air-to-air missiles.,可携带 AIM-9J 空对空导弹。
-mod,modification/us_aim_9j,AIM-9J,AIM-9J
 mod,modification/nord_aa_20/desc,Allows the installation of Nord AA.20 air-to-air missiles.,可携带 AA.20 空对空导弹。
 mod,modification/nord_aa_20,Nord AA.20,AA.20
 mod,modification/sea_hawk_mk101/desc,Allows the installation of AIM-9B air-to-air missiles.,可携带 AIM-9B 空对空导弹。
@@ -27148,6 +27600,10 @@ mod,modification/fr_aam_shafrir_2/desc,Allows the installation of Shafrir 2 air-
 mod,modification/fr_aam_shafrir_2,Shafrir 2,蜻蜓 2
 mod,modification/il_python_3/desc,Allows the installation of Python 3 air-to-air missiles.,可携带 怪蛇-3 空对空导弹。
 mod,modification/il_python_3,Python 3,怪蛇 3
+mod,modification/il_python_4/desc,Allows the installation of Python 4 air-to-air missiles.,可携带 怪蛇-4 空对空导弹。
+mod,modification/il_python_4,Python 4,怪蛇 4
+mod,modification/il_python_5/desc,Allows the installation of Python 5 air-to-air missiles.,可携带 怪蛇-5 空对空导弹。
+mod,modification/il_python_5,Python 5,怪蛇 5
 mod,modification/mi_24_r_60/desc,Allows the installation of R-60 air-to-air missiles.,可携带 R-60 空对空导弹。
 mod,modification/mi_24_r_60,R-60,R-60
 mod,modification/mi_24_r_60_2/desc,Allows the installation of additional R-60 air-to-air missiles.,可携带额外的 R-60 空对空导弹。
@@ -27190,6 +27646,8 @@ mod,modification/cn_pl8/desc,Allows the installation of PL-8 air-to-air missiles
 mod,modification/cn_pl8,PL-8,霹雳-8
 mod,modification/cn_pl8b/desc,Allows the installation of PL-8B air-to-air missiles.,可携带 霹雳-8B 空对空导弹。
 mod,modification/cn_pl8b,PL-8B,霹雳-8B
+mod,modification/cn_pl10/desc,Allows the installation of PL-10 air-to-air missiles.,可携带 霹雳-10 空对空导弹。
+mod,modification/cn_pl10,PL-10,霹雳-10
 mod,modification/cn_pl11/desc,Allows the installation of PL-11 air-to-air missiles.,可携带 霹雳-11 空对空导弹。
 mod,modification/cn_pl11,PL-11,霹雳-11
 mod,modification/cn_pl12/desc,Allows the installation of PL-12 air-to-air missiles.,可携带 霹雳-12 空对空导弹。
@@ -27220,6 +27678,8 @@ mod,modification/us_500lb_m82_2/desc,Allows the installation of additional 500 l
 mod,modification/us_500lb_m82_2,M82-2,M82-2
 mod,modification/us_mine_mk13_mod0/desc,Allows the installation of 1000 lb mines.,"可携带 1,000 磅水雷。"
 mod,modification/us_mine_mk13_mod0,Mk 13 Mod 0,Mk 13 Mod 0
+mod,modification/us_mine_mk10_mod3/desc,Allows the installation of mines.,可携带航空水雷。
+mod,modification/us_mine_mk10_mod3,Mk 10 Mod 3,Mk 10 Mod 3
 mod,modification/us_1000lb_m83/desc,Allows the installation of 1000 lb bombs.,"可携带 1,000 磅炸弹。"
 mod,modification/us_1000lb_m83,M83,M83
 mod,modification/us_1000lb_m83_2/desc,Allows the installation of additional 1000 lb bombs.,"可携带额外的 1,000 磅炸弹。"
@@ -28101,6 +28561,7 @@ mod,engine_model/ai_25tl,AI-25TL,AI-25TL
 mod,engine_model/j85_can_15,J85-CAN-15,J85-CAN-15
 mod,engine_model/t800_lht_801,T800-LHT-801,T800-LHT-801
 mod,engine_model/sagita_i_sr,Sagitta I-SR,天箭座 I-SR
+mod,aps/arena,Arena,Arena
 mod,aps/arena_m,Arena-M,竞技场-M
 mod,aps/arena_e,Arena-E,竞技场-E
 mod,aps/amap_ads,StrikeShield,打击盾
@@ -28127,6 +28588,8 @@ mod,engine_model/avon_26,Avon Mk.26,埃汶 Mk 26
 mod,engine_model/cts800-4n,CTS800-4N,CTS800-4N
 mod,engine_model/arriel_2e,Arriel 2E,阿赫耶 2E
 mod,engine_model/CT7-8E,CT7-8E,CT7-8E
+mod,engine_model/f135_pw_100,F135-PW-100,F135-PW-100
+mod,engine_model/ws_21,WS-21,涡扇-21
 mod,modification/ship_sonar,Sonar,声呐
 mod,modification/ship_sonar/desc,Sonar allows to detect submarines,声呐可用于探测水下的潜水艇。
 mod,CLIPPED_LANG_KEEP_IT_ALWAYS_FIRST,,
